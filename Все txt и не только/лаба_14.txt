@@ -1,0 +1,6 @@
+cd D:\Документы\КПО_2\15\SE_Lab14\Debug
+SE_Lab14.exe -in:in.txt -out:in.txt.out -log:in.txt.log
+
+                              
+
+cd D:\Документы\КПО_2\666666666666666\SE_Lab14\Debug

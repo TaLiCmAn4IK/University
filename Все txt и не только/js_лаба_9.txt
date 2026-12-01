@@ -1,0 +1,50 @@
+getDescription - Метод: возвращает описание фигуры
+changeAddress - Метод для изменения адреса
+getFullYear - Текущий год
+let Circle = Object.create(Shape) - создает пустой объект с Shape в качестве прототипа
+let GreenCircle = Object.create(Circle) - // Создает объект GreenCircle, который наследует от Circle (а через него от Shape)
+
+// SmallSquare → Square → Shape
+// GreenCircle → Circle → Shape
+// Triangle → Shape
+
+
+1. ВСТРОЕННЫЕ ПРОТОТИПЫ
+Что это: У каждого типа данных в JavaScript есть свой прототип со стандартными методами.
+Ваш пример из кода:
+let arr = [1, 2, 3]
+// arr.map берётся из Array.prototype
+// arr.toString берётся из Array.prototype → Object.prototype
+Объяснение на вашем примере:
+Когда вы создаете массив [1, 2, 3], он автоматически получает прототип Array.prototype
+Все методы массивов (map, filter, forEach и т.д.) живут в Array.prototype
+
+3. Собственные vs унаследованные свойства:
+hasOwnProperty('property') — проверяет собственное свойство
+Object.getOwnPropertyNames(obj) — возвращает только собственные свойства
+Переопределение свойств в потомках не меняет свойства в прототипах
+
+
+F.PROTOTYPE (КОНСТРУКТОР ФУНКЦИИ) - Что это: У каждой функции-конструктора есть свойство .prototype. При создании объектов через new, этот прототип становится прототипом нового объекта.
+Human_1 - функция-конструктор
+Human_1.prototype - объект, который станет прототипом для всех созданных через new Human_1
+h.__proto__ === Human_1.prototype - true
+
+
+Где хранится метод:
+// Для классов:
+console.log(Human.prototype.getFullName)  // function
+console.log(human1.__proto__.getFullName) // function
+
+// Для объектов через Object.create:
+console.log(GreenCircle.getDescription === Shape.getDescription)  // true
+
+
+
+#birthYear  // Приватное поле (ES2022). Доступно только внутри класса
+                // Символ # обозначает приватность поля
+
+
+Get (Геттер) — для ЧТЕНИЯ значения
+
+set age() - контроль установки значения
