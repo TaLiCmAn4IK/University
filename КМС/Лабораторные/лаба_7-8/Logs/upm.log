@@ -1,0 +1,32 @@
+[2026-10-27T07:46:36.140Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.4f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 14192 --ipc-path Unity-Upm-14192 -l 2 --log-file 'D:\\Документы 2026\\University\\КМС\\Лабораторные\\лаба_7-8/Logs/upm.log'
+[2026-10-27T07:46:36.176Z][INFO] IPC server started (IPC path=Unity-Upm-14192).
+[2026-10-27T07:46:36.177Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-14192.
+[2026-10-27T07:46:45.477Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-27T07:46:45.602Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-10-27T07:46:45.617Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-27T07:46:47.021Z][INFO] config:project:get-registries --> 200 (1419 ms)
+[2026-10-27T07:46:47.080Z][INFO] project:list-packages --> 200 (1463 ms)
+[2026-10-27T07:46:47.081Z][INFO] project:list-packages --> 200 (1604 ms)
+[2026-10-27T07:46:57.770Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-27T07:46:57.814Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-27T07:46:57.893Z][INFO] project:list-packages --> 200 (123 ms)
+[2026-10-27T07:46:57.944Z][INFO] project:list-packages --> 200 (130 ms)
+[2026-10-27T07:46:58.031Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-27T07:46:58.120Z][INFO] project:list-packages --> 200 (89 ms)
+[2026-10-27T07:46:58.152Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-10-27T07:46:58.157Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-10-27T07:47:01.341Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-27T07:47:01.467Z][INFO] project:list-packages --> 200 (126 ms)
+[2026-10-27T07:47:12.161Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-27T07:47:15.466Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.96] from registry 'https://packages.unity.com'
+[2026-10-27T07:47:22.511Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.96] from registry 'https://packages.unity.com' (size: 11.5 kB, time: 7s)
+[2026-10-27T07:47:30.325Z][INFO] project:list-packages --> 200 (18164 ms)

@@ -1,0 +1,35 @@
+[2026-10-14T06:48:21.316Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.4f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 18092 --ipc-path Unity-Upm-18092 -l 2 --log-file 'D:\\Документы 2026\\University\\КМС\\Лабораторные\\лаба_5\\лаба_5/Logs/upm.log'
+[2026-10-14T06:48:21.356Z][INFO] IPC server started (IPC path=Unity-Upm-18092).
+[2026-10-14T06:48:21.356Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-18092.
+[2026-10-14T06:48:29.772Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-14T06:48:29.897Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-10-14T06:48:29.907Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-14T06:48:30.617Z][INFO] config:project:get-registries --> 200 (720 ms)
+[2026-10-14T06:48:30.700Z][INFO] project:list-packages --> 200 (928 ms)
+[2026-10-14T06:48:30.703Z][INFO] project:list-packages --> 200 (796 ms)
+[2026-10-14T06:48:49.232Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-14T06:48:49.277Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-14T06:48:49.440Z][INFO] project:list-packages --> 200 (208 ms)
+[2026-10-14T06:48:49.499Z][INFO] project:list-packages --> 200 (221 ms)
+[2026-10-14T06:48:50.533Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-14T06:48:50.644Z][INFO] project:list-packages --> 200 (111 ms)
+[2026-10-14T06:48:50.817Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-10-14T06:48:50.821Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-10-14T06:48:53.981Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-14T06:48:54.114Z][INFO] project:list-packages --> 200 (133 ms)
+[2026-10-14T06:48:55.836Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ai.assistant"
+}
+[2026-10-14T06:49:00.437Z][INFO] packages:get-packageinfo --> 200 (4601 ms)
+[2026-10-14T06:49:00.523Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-14T06:49:12.540Z][INFO] project:list-packages --> 200 (12017 ms)

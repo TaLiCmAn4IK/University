@@ -1,0 +1,382 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-vadim" at "2026-10-07T06:43:29.1549971Z"
+Built from '6000.6/staging' branch; Version is '6000.6.4f1 (12bfff696524) revision 1228799'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Core' Language: 'ru' Physical Memory: 16167 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-10-07T06:43:29Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 15256, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              0c8336de0cc0405981e6600b61c4104e
+  Correlation Id:          30a4aeab6fbb81e9177460c379bcafea
+  External correlation Id: 3278617026591419460
+  Machine Id:              vJx6c5G8cpY6TO609QDW9+stjis=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-vadim" (connect: 0.00s, validation: 0.00s, handshake: 0.03s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-vadim-notifications" at "2026-10-07T06:43:29.1894604Z"
+[Licensing::Module] Licensing Background thread has ended after 0.03s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.4f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW1
+-projectPath
+D:/Документы 2026/Документы/КМС/Лабораторные/лаба_3-4/Model_Lab_3_4
+-logFile
+Logs/AssetImportWorkerHW1.log
+-srvPort
+56071
+-parentPid
+1816
+-analyticsCloudUserId
+7972628991219
+-analyticsCloudProjectId
+276d93b3-8723-4c9a-9aa9-845e40595b51
+-analyticsLocalProjectId
+f545024c6b35dc245b69873f9dfef107
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+dd86364ed08e87a148d555664db2c5cb6ba60394
+-cbmMachineId
+vJx6c5G8cpY6TO609QDW9+stjis=
+-licensingIpc
+LicenseClient-vadim
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: D:/Документы 2026/Документы/КМС/Лабораторные/лаба_3-4/Model_Lab_3_4
+D:/Документы 2026/Документы/КМС/Лабораторные/лаба_3-4/Model_Lab_3_4
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [10604]  Target information:
+
+Player connection [10604]  * "[IP] 169.254.20.35 [Port] 0 [Flags] 2 [Guid] 2665226447 [EditorId] 2665226447 [Version] 1048832 [Id] WindowsEditor(7,4eLoBeK) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [10604]  * "[IP] 10.53.251.21 [Port] 0 [Flags] 2 [Guid] 2665226447 [EditorId] 2665226447 [Version] 1048832 [Id] WindowsEditor(7,4eLoBeK) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [10604] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [10604] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 79111a389dd6afe3364497b8d0bee7ca
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Refreshing native plugins compatible for Editor in 3.50 ms, found 5 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.4f1 (12bfff696524)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.4f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Документы 2026/Документы/КМС/Лабораторные/лаба_3-4/Model_Lab_3_4/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3060 Laptop GPU (ID=0x2560)
+    Vendor:          NVIDIA
+    VRAM:            5994 MB
+    App VRAM Budget: 5226 MB
+    Driver:          32.0.16.1714
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.4f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.4f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.4f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.4f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56948
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.4f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.4f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001710 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.481 seconds
+Domain Reload Profiling: 1019ms
+	BeginReloadAssembly (120ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (62ms)
+	LoadAllAssembliesAndSetupDomain (334ms)
+		LoadAssemblies (118ms)
+		TypeCache.Refresh (234ms)
+			TypeCache.ScanAssembly (219ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (481ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (104ms)
+			ProcessInitializeOnLoadAttributes (97ms)
+			ProcessInitializeOnLoadMethodAttributes (161ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-TN62-C9F2-4FA2-Y8JN-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 7972628991219-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 2.72 ms, found 5 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.308 seconds
+Domain Reload Profiling: 3794ms
+	BeginReloadAssembly (200ms)
+		DisableScriptedObjects (11ms)
+		CreateAndSetChildDomain (32ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (89ms)
+	LoadAllAssembliesAndSetupDomain (1165ms)
+		LoadAssemblies (429ms)
+		TypeCache.Refresh (469ms)
+			TypeCache.ScanAssembly (439ms)
+		AnalyzeDomain (173ms)
+			BuildScriptInfoCaches (162ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (2309ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (163ms)
+			ProcessInitializeOnLoadAttributes (1362ms)
+			ProcessInitializeOnLoadMethodAttributes (414ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (14ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+WARNING: Shader Unsupported: 'Hidden/Builtin_TerrainVisualization' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 2.06 ms, found 5 plugins.
+Unloading 283 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 12285 unused Assets / (44.9 MB). Loaded Objects now: 13140.
+Memory consumption went from 0.59 GB to 0.55 GB.
+Total: 32.815200 ms (FindLiveObjects: 2.860200 ms CreateObjectMapping: 1.274600 ms MarkObjects: 19.651900 ms  DeleteObjects: 8.546900 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+WARNING: Shader Unsupported: 'Hidden/Builtin_TerrainVisualization' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Refreshing native plugins compatible for Editor in 3.02 ms, found 5 plugins.
+Unloading 277 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 277 unused Assets / (31.3 MB). Loaded Objects now: 13140.
+Memory consumption went from 0.58 GB to 0.55 GB.
+Total: 29.510300 ms (FindLiveObjects: 1.919400 ms CreateObjectMapping: 0.433700 ms MarkObjects: 20.430700 ms  DeleteObjects: 5.911000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-07T06:50:48.8457126Z
+  Time since last request: 811.41588260000003 seconds.
+  importAddress: GUID: da02531a879811e48a7f7766744588c8 - Path: Assets/TerrainSampleAssets/Textures/Heightmaps/Slope02_Heightmap.tiff - Importer: PreviewImporter
+Importing 'GUID: da02531a879811e48a7f7766744588c8 - Path: Assets/TerrainSampleAssets/Textures/Heightmaps/Slope02_Heightmap.tiff - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: da02531a879811e48a7f7766744588c8' -> (Import Result ID: 'e4af16f9012be85d5354d4f07aeb5e30') in 0.198 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ebf090276001cd4f0b75462af662cc56 DependenciesID=985a739aab53a05f17c2f9e917861981 StaticDependenciesID=3353e1246a070adee57f674a608ffd73 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-07T06:50:49.098345Z
+  Time since last request: 0.0008446 seconds.
+  importAddress: GUID: bac2ee7bfc3dea8438d082adcfe5219b - Path: Assets/TerrainSampleAssets/Textures/Heightmaps/Slope04_Heightmap.tiff - Importer: PreviewImporter
+Importing 'GUID: bac2ee7bfc3dea8438d082adcfe5219b - Path: Assets/TerrainSampleAssets/Textures/Heightmaps/Slope04_Heightmap.tiff - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: bac2ee7bfc3dea8438d082adcfe5219b' -> (Import Result ID: 'e3aa6918420bf9a19d6ccb2927678975') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7daeea55ae875dcc5ed890e71d54bb16 DependenciesID=1de9a46301b5f42148788485a2eb3c95 StaticDependenciesID=86af857443fcd01a06fe3c58914b85e5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-07T06:50:49.1869275Z
+  Time since last request: 0.0038905 seconds.
+  importAddress: GUID: 282e12329d9099343890f875c1429e1a - Path: Assets/TerrainSampleAssets/Textures/Heightmaps/Slope03_Heightmap.tiff - Importer: PreviewImporter
+Importing 'GUID: 282e12329d9099343890f875c1429e1a - Path: Assets/TerrainSampleAssets/Textures/Heightmaps/Slope03_Heightmap.tiff - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 282e12329d9099343890f875c1429e1a' -> (Import Result ID: 'abc901e86eebfbc8d1445cbc4962c75b') in 0.058 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55c8045bfdaf35be7b3e22ee0b70fbe0 DependenciesID=7bac9c645934850bbd69f93100f6faa4 StaticDependenciesID=779b8634048a5c8b639b0924c3563329 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-07T06:50:49.2996529Z
+  Time since last request: 0.0027519 seconds.
+  importAddress: GUID: bd916b355f53ab144901eeb862a0be0b - Path: Assets/TerrainSampleAssets/Textures/Heightmaps/Volcano02_Heightmap.tif - Importer: PreviewImporter
+Importing 'GUID: bd916b355f53ab144901eeb862a0be0b - Path: Assets/TerrainSampleAssets/Textures/Heightmaps/Volcano02_Heightmap.tif - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: bd916b355f53ab144901eeb862a0be0b' -> (Import Result ID: '4e21d08b34ac8d7e1fba8579d77629b2') in 0.044 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9f07a307a65769b2245340690333ad63 DependenciesID=0bc57e42f9ff1a51c59804c476405ef7 StaticDependenciesID=d4568a20467ac4314c4ab357f71d541e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-07T06:50:59.2718276Z
+  Time since last request: 9.8934055 seconds.
+  importAddress: GUID: 8e255f57d15705e488d4db5425239501 - Path: Assets/TerrainSampleAssets/Textures/Terrain/Pebbles_C_BaseColor.tif - Importer: PreviewImporter
+Importing 'GUID: 8e255f57d15705e488d4db5425239501 - Path: Assets/TerrainSampleAssets/Textures/Terrain/Pebbles_C_BaseColor.tif - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8e255f57d15705e488d4db5425239501' -> (Import Result ID: '600385a269389720ff10427a1455fd71') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dba5b05d183b381f4ea66e136eb225e1 DependenciesID=8166f04eedd9b40e21690d0e7940e191 StaticDependenciesID=caa7e2eb3e56c0688a4a230f4309371f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-07T06:50:59.3644758Z
+  Time since last request: 0.004148 seconds.
+  importAddress: GUID: 37bf2efdabb269f4b891344af9233d9e - Path: Assets/TerrainSampleAssets/Textures/Terrain/Pebbles_C_MaskMap.tif - Importer: PreviewImporter
+Importing 'GUID: 37bf2efdabb269f4b891344af9233d9e - Path: Assets/TerrainSampleAssets/Textures/Terrain/Pebbles_C_MaskMap.tif - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 37bf2efdabb269f4b891344af9233d9e' -> (Import Result ID: '8a6dae2c11d2ed85be2290367491ae28') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c9b4ea090f29e47a24100188798417e3 DependenciesID=ee80130052d53e10f33193c0bc761a0c StaticDependenciesID=6e91e703b09bb95495040d505b83b1b7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-07T06:50:59.5040217Z
+  Time since last request: 0.0225033 seconds.
+  importAddress: GUID: eb0c8b2f7b0da9944ae8e4156f2ec349 - Path: Assets/TerrainSampleAssets/Textures/Details/Plant_Thickness.tif - Importer: PreviewImporter
+Importing 'GUID: eb0c8b2f7b0da9944ae8e4156f2ec349 - Path: Assets/TerrainSampleAssets/Textures/Details/Plant_Thickness.tif - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: eb0c8b2f7b0da9944ae8e4156f2ec349' -> (Import Result ID: 'bcea8ffe55d23c9f678012ce72ea265e') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1a3a8802fd13af05a54bbd69e6da28c5 DependenciesID=19b91e377e65aced6526a93e5fda15f2 StaticDependenciesID=7db4fea022eb70d6dc04c17ecee39169 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-07T06:51:06.3755945Z
+  Time since last request: 6.7810457 seconds.
+  importAddress: GUID: 32c701976955001429b200f33da0d4a9 - Path: Assets/TerrainSampleAssets/Textures/Terrain/Sand_MaskMap.tif - Importer: PreviewImporter
+Importing 'GUID: 32c701976955001429b200f33da0d4a9 - Path: Assets/TerrainSampleAssets/Textures/Terrain/Sand_MaskMap.tif - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 32c701976955001429b200f33da0d4a9' -> (Import Result ID: '4c6b65a2f6c986d601f02b277951d7e4') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bdb5470b10017e2eaccf769767c0a0dd DependenciesID=291c2bc197e5c7e5d8b19cb1e4549ffa StaticDependenciesID=63a1beadd08407ea0fb06d11870edcc7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-07T06:51:06.7737372Z
+  Time since last request: 0.3192522 seconds.
+  importAddress: GUID: ffa01093856b873448237de84289ee85 - Path: Assets/TerrainSampleAssets/Textures/Terrain/Snow_BaseColor.tif - Importer: PreviewImporter
+Importing 'GUID: ffa01093856b873448237de84289ee85 - Path: Assets/TerrainSampleAssets/Textures/Terrain/Snow_BaseColor.tif - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ffa01093856b873448237de84289ee85' -> (Import Result ID: '59f714e2fafa97ea205976bd8fdfc764') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a704c20d1f859b31175b4e7e66516970 DependenciesID=7dc79ec4d57b2dc0e5baf8b8052d9acb StaticDependenciesID=7ffaaafe753270607b98dd1da19aa1e2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-07T06:51:06.9257984Z
+  Time since last request: 0.0817304 seconds.
+  importAddress: GUID: baca4d94b1d1d8046ab52ce1570a24c7 - Path: Assets/TerrainSampleAssets/Textures/Terrain/Snow_Normal.tif - Importer: PreviewImporter
+Importing 'GUID: baca4d94b1d1d8046ab52ce1570a24c7 - Path: Assets/TerrainSampleAssets/Textures/Terrain/Snow_Normal.tif - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: baca4d94b1d1d8046ab52ce1570a24c7' -> (Import Result ID: 'f34874b6d2f4c2a65207ddfed231a410') in 0.072 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0725745d87193eeeef3a142d8c8c0e53 DependenciesID=41e7e131f1c41a5ad0decd7b1881fbe6 StaticDependenciesID=f3ed21c2799bcbea0af0f41eedb3ee5a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-07T06:51:07.5466161Z
+  Time since last request: 0.4789366 seconds.
+  importAddress: GUID: e39c4b98a4756b043a23fb5b81e7b25a - Path: Assets/TerrainSampleAssets/Textures/Terrain/Tidal_Pools_MaskMap.tif - Importer: PreviewImporter
+Importing 'GUID: e39c4b98a4756b043a23fb5b81e7b25a - Path: Assets/TerrainSampleAssets/Textures/Terrain/Tidal_Pools_MaskMap.tif - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e39c4b98a4756b043a23fb5b81e7b25a' -> (Import Result ID: '3322c7bf254bb3f1b9894631f237b934') in 0.051 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ee08fcf0d91d5cc8fdb1767b0feefa56 DependenciesID=9cc8b2ca1f650b111f9206dd031de289 StaticDependenciesID=9f96564bee50bf58b74bfe5dba9b8f24 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-07T06:51:07.6580841Z
+  Time since last request: 0.0035363 seconds.
+  importAddress: GUID: 28b218fb0e12c994d8f0b586f65545f2 - Path: Assets/TerrainSampleAssets/Textures/Terrain/Tidal_Pools_Normal.tif - Importer: PreviewImporter
+Importing 'GUID: 28b218fb0e12c994d8f0b586f65545f2 - Path: Assets/TerrainSampleAssets/Textures/Terrain/Tidal_Pools_Normal.tif - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 28b218fb0e12c994d8f0b586f65545f2' -> (Import Result ID: 'd925418f4410ee3b0cb5627cf10f1193') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a435cc0f44d9516d35eff9ef91652610 DependenciesID=6454258d4889250eabefec09127e7536 StaticDependenciesID=8b44c2cea1c6492cfdab262b0d98def1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+WARNING: Shader Unsupported: 'Hidden/Builtin_TerrainVisualization' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Refreshing native plugins compatible for Editor in 6.00 ms, found 5 plugins.
+Unloading 277 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 277 unused Assets / (31.6 MB). Loaded Objects now: 13147.
+Memory consumption went from 0.58 GB to 0.55 GB.
+Total: 76.119700 ms (FindLiveObjects: 3.289800 ms CreateObjectMapping: 0.993300 ms MarkObjects: 61.011200 ms  DeleteObjects: 9.711700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

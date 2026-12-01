@@ -1,0 +1,21 @@
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 79111a389dd6afe3364497b8d0bee7ca
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+[Warning] Evict-before-extend: reclaimed cold content for 105868-byte alloc
+[Warning] Evict-before-extend: reclaimed cold content for 150092-byte alloc
+[Warning] Evict-before-extend: reclaimed cold content for 150228-byte alloc
+[Warning] Evict-before-extend: reclaimed cold content for 19900-byte alloc
+[Warning] Evict-before-extend: reclaimed cold content for 310928-byte alloc
+[Warning] Evict-before-extend: reclaimed cold content for 213252-byte alloc
+[Warning] Evict-before-extend: reclaimed cold content for 1417416-byte alloc
+[Warning] Evict-before-extend: reclaimed cold content for 1192164-byte alloc
+[Warning] Evict-before-extend: reclaimed cold content for 1230884-byte alloc
+[Warning] Evict-before-extend: reclaimed cold content for 820372-byte alloc
+[Warning] Evict-before-extend: reclaimed cold content for 368920-byte alloc
+[Warning] Evict-before-extend: reclaimed cold content for 695652-byte alloc
+Shut down UDS service system complete

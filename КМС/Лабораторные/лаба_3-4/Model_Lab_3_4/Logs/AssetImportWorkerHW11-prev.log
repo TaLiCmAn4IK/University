@@ -1,0 +1,499 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.4f1 (12bfff696524) revision 1228799'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Core' Language: 'ru' Physical Memory: 16167 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-10-06T22:19:45Z
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-vadim" at "2026-10-06T22:19:45.2541599Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 23356, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              a8ae11e4fab74396b3c87421893d1b20
+  Correlation Id:          244ccca670740e8d75d7f4438e4253ac
+  External correlation Id: 7043629147416759204
+  Machine Id:              vJx6c5G8cpY6TO609QDW9+stjis=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-vadim" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-vadim-notifications" at "2026-10-06T22:19:45.2932941Z"
+[Licensing::Module] Licensing Background thread has ended after 0.04s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.4f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW11
+-projectPath
+D:/Документы 2026/Документы/КМС/Лабораторные/лаба_3-4/Model_Lab_3_4
+-logFile
+Logs/AssetImportWorkerHW11.log
+-srvPort
+53976
+-parentPid
+4120
+-analyticsCloudUserId
+7972628991219
+-analyticsCloudProjectId
+276d93b3-8723-4c9a-9aa9-845e40595b51
+-analyticsLocalProjectId
+f545024c6b35dc245b69873f9dfef107
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+dd86364ed08e87a148d555664db2c5cb6ba60394
+-cbmMachineId
+vJx6c5G8cpY6TO609QDW9+stjis=
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: D:/Документы 2026/Документы/КМС/Лабораторные/лаба_3-4/Model_Lab_3_4
+D:/Документы 2026/Документы/КМС/Лабораторные/лаба_3-4/Model_Lab_3_4
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [23568]  Target information:
+
+Player connection [23568]  * "[IP] 192.168.100.3 [Port] 0 [Flags] 2 [Guid] 4264690245 [EditorId] 4264690245 [Version] 1048832 [Id] WindowsEditor(7,4eLoBeK) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23568]  * "[IP] 169.254.20.35 [Port] 0 [Flags] 2 [Guid] 4264690245 [EditorId] 4264690245 [Version] 1048832 [Id] WindowsEditor(7,4eLoBeK) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23568] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [23568] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Refreshing native plugins compatible for Editor in 13.88 ms, found 5 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.4f1 (12bfff696524)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.4f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Документы 2026/Документы/КМС/Лабораторные/лаба_3-4/Model_Lab_3_4/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3060 Laptop GPU (ID=0x2560)
+    Vendor:          NVIDIA
+    VRAM:            5994 MB
+    App VRAM Budget: 5226 MB
+    Driver:          32.0.16.1714
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.4f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.4f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.4f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.4f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56468
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.4f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.4f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004422 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.641 seconds
+Domain Reload Profiling: 1245ms
+	BeginReloadAssembly (129ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (76ms)
+	LoadAllAssembliesAndSetupDomain (371ms)
+		LoadAssemblies (126ms)
+		TypeCache.Refresh (263ms)
+			TypeCache.ScanAssembly (245ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (642ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (114ms)
+			ProcessInitializeOnLoadAttributes (106ms)
+			ProcessInitializeOnLoadMethodAttributes (299ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-TN62-C9F2-4FA2-Y8JN-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 7972628991219-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 2.07 ms, found 5 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.356 seconds
+Domain Reload Profiling: 3849ms
+	BeginReloadAssembly (210ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (34ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (95ms)
+	LoadAllAssembliesAndSetupDomain (1160ms)
+		LoadAssemblies (473ms)
+		TypeCache.Refresh (430ms)
+			TypeCache.ScanAssembly (400ms)
+		AnalyzeDomain (171ms)
+			BuildScriptInfoCaches (160ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (2356ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			BeforeProcessingInitializeOnLoad (161ms)
+			ProcessInitializeOnLoadAttributes (1405ms)
+			ProcessInitializeOnLoadMethodAttributes (421ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+WARNING: Shader Unsupported: 'Hidden/Builtin_TerrainVisualization' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 2.07 ms, found 5 plugins.
+Unloading 283 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 12285 unused Assets / (44.7 MB). Loaded Objects now: 13138.
+Memory consumption went from 0.59 GB to 0.55 GB.
+Total: 26.283900 ms (FindLiveObjects: 2.663800 ms CreateObjectMapping: 1.205800 ms MarkObjects: 14.911900 ms  DeleteObjects: 7.092100 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+WARNING: Shader Unsupported: 'Hidden/Builtin_TerrainVisualization' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Refreshing native plugins compatible for Editor in 2.83 ms, found 5 plugins.
+Unloading 277 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 277 unused Assets / (31.8 MB). Loaded Objects now: 13138.
+Memory consumption went from 0.58 GB to 0.55 GB.
+Total: 21.977900 ms (FindLiveObjects: 1.526000 ms CreateObjectMapping: 0.417700 ms MarkObjects: 14.950600 ms  DeleteObjects: 4.709000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:20:57.6718094Z
+  Time since last request: 18585.2390075000003 seconds.
+  importAddress: GUID: 8568aeed00471684e8887716bfd591a3 - Path: Assets/CubeMaterial.mat - Importer: PreviewImporter
+Importing 'GUID: 8568aeed00471684e8887716bfd591a3 - Path: Assets/CubeMaterial.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8568aeed00471684e8887716bfd591a3' -> (Import Result ID: 'ae6d215c3a1391e86563ab6637ab77df') in 0.868 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5eae04fd6f7dcdc7d71fc2cb497bb577 DependenciesID=5410d51d1a20d16645ef6c1eab3982b2 StaticDependenciesID=ec2b13e98c6decbcf801e4327f0b4cf2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 342
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:21:35.794752Z
+  Time since last request: 37.2106339 seconds.
+  importAddress: GUID: 30b51375156b10e4780537d5793a26c9 - Path: Assets/TerrainSampleAssets/Textures/Terrain/Rock_MaskMap.tif - Importer: PreviewImporter
+Importing 'GUID: 30b51375156b10e4780537d5793a26c9 - Path: Assets/TerrainSampleAssets/Textures/Terrain/Rock_MaskMap.tif - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 30b51375156b10e4780537d5793a26c9' -> (Import Result ID: '596eed45ce0871b297e13f4ee799d0b8') in 0.050 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=85135664905dd2ca400f860d253f5a77 DependenciesID=40fbad23fc1d8c36195666fe822b913f StaticDependenciesID=601e5a4da639034bbd866931ee828f6f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:21:35.8696762Z
+  Time since last request: 0.000355 seconds.
+  importAddress: GUID: e257fa53a087b404d8579225e1c7cddb - Path: Assets/TerrainSampleAssets/Textures/Terrain/Soil_Rocks_BaseColor.tif - Importer: PreviewImporter
+Importing 'GUID: e257fa53a087b404d8579225e1c7cddb - Path: Assets/TerrainSampleAssets/Textures/Terrain/Soil_Rocks_BaseColor.tif - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e257fa53a087b404d8579225e1c7cddb' -> (Import Result ID: 'e9c3d90cec5393be1fc833874d4b7425') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef635b58e6b218a4e4e92d7cac3ac9de DependenciesID=dd888cc06219989a0afe3bcb6b2caa68 StaticDependenciesID=e8dde81a4335803f86c425846ae817af 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:21:35.9079957Z
+  Time since last request: 0.0003774 seconds.
+  importAddress: GUID: d39a1b9e5d5c7b9499f579fa5c70a2a3 - Path: Assets/TerrainSampleAssets/Textures/Terrain/Rock_Normal.tif - Importer: PreviewImporter
+Importing 'GUID: d39a1b9e5d5c7b9499f579fa5c70a2a3 - Path: Assets/TerrainSampleAssets/Textures/Terrain/Rock_Normal.tif - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d39a1b9e5d5c7b9499f579fa5c70a2a3' -> (Import Result ID: '5883c2baad274bf349a048e302ebd244') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=64f19e7ffe7fe06bf6e5515e6640431c DependenciesID=1506106d89ba276a7d36b3ae3253cce5 StaticDependenciesID=46a9737198817630ba70e2d6a8e2920d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+WARNING: Shader Unsupported: 'Hidden/Builtin_TerrainVisualization' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Refreshing native plugins compatible for Editor in 2.52 ms, found 5 plugins.
+Unloading 277 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 278 unused Assets / (31.6 MB). Loaded Objects now: 13299.
+Memory consumption went from 0.61 GB to 0.58 GB.
+Total: 26.084400 ms (FindLiveObjects: 1.876900 ms CreateObjectMapping: 0.463700 ms MarkObjects: 16.509900 ms  DeleteObjects: 6.802100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:21:39.1237056Z
+  Time since last request: 3.169018 seconds.
+  importAddress: GUID: 1e3e5cc5e9edef94c89ad231c8c612fc - Path: Assets/NewLayer.terrainlayer - Importer: PreviewImporter
+Importing 'GUID: 1e3e5cc5e9edef94c89ad231c8c612fc - Path: Assets/NewLayer.terrainlayer - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1e3e5cc5e9edef94c89ad231c8c612fc' -> (Import Result ID: '9c8048e80e783316968d6821bd13372c') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5e119cd540c85a29fd1e7fbbfe329881 DependenciesID=33b8eed1774ea24a46b4eeb589e60b42 StaticDependenciesID=d33dcd26f3daf32e8180be663fad7827 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+WARNING: Shader Unsupported: 'Hidden/Builtin_TerrainVisualization' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Refreshing native plugins compatible for Editor in 2.25 ms, found 5 plugins.
+Unloading 277 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 277 unused Assets / (31.5 MB). Loaded Objects now: 13301.
+Memory consumption went from 0.61 GB to 0.58 GB.
+Total: 29.011100 ms (FindLiveObjects: 1.790000 ms CreateObjectMapping: 0.510800 ms MarkObjects: 20.328300 ms  DeleteObjects: 5.881700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:27:58.9665174Z
+  Time since last request: 379.7918378 seconds.
+  importAddress: GUID: 72fa5ff6a5097994d826229becaeba1a - Path: Assets/New Terrain.asset - Importer: PreviewImporter
+Importing 'GUID: 72fa5ff6a5097994d826229becaeba1a - Path: Assets/New Terrain.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 72fa5ff6a5097994d826229becaeba1a' -> (Import Result ID: '477855890bf04f37af4b94b9e746a952') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8c7e0966279cfd71e4806513d9d0722f DependenciesID=b2af7a8747d5524eb10ee08998732155 StaticDependenciesID=2af88af357d7da5ae397046bc7807902 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:27:59.4227855Z
+  Time since last request: 0.4056779 seconds.
+  importAddress: GUID: 4529515ba4b8e8147a6d26582e76d398 - Path: Assets/New Material.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4529515ba4b8e8147a6d26582e76d398 - Path: Assets/New Material.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4529515ba4b8e8147a6d26582e76d398' -> (Import Result ID: 'a7fc9168a41efa4d7675ffa057cced58') in 0.067 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ce1c30061d2a923bcf83270554c6fb62 DependenciesID=f7ec5ad96cf6ba566957c571b66e5005 StaticDependenciesID=a316f1b461df2d053322487498563f30 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:28:52.7346675Z
+  Time since last request: 53.2139059 seconds.
+  importAddress: GUID: 2449e781c2b264cf7ad7dbce59fa9dcb - Path: Packages/com.unity.dt.app-ui/PackageResources/Icons/Regular/CloudSlash.png - Importer: PreviewImporter
+Importing 'GUID: 2449e781c2b264cf7ad7dbce59fa9dcb - Path: Packages/com.unity.dt.app-ui/PackageResources/Icons/Regular/CloudSlash.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2449e781c2b264cf7ad7dbce59fa9dcb' -> (Import Result ID: 'c13da332535d0d1c427b1b9f4292da49') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=459dd60e75052f84a826b1181d0e807c DependenciesID=3b31db5e78884a7775e11b169f40ad69 StaticDependenciesID=135299a84bb96b33f8931e2a9eb42a4a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:28:52.7826929Z
+  Time since last request: 0.0006406 seconds.
+  importAddress: GUID: f911a8577fa9a4546a6b255bcf888baf - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/Lighting/VolumetricClouds/VolumetricClouds.compute - Importer: PreviewImporter
+Importing 'GUID: f911a8577fa9a4546a6b255bcf888baf - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/Lighting/VolumetricClouds/VolumetricClouds.compute - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f911a8577fa9a4546a6b255bcf888baf' -> (Import Result ID: 'a382cd5537c7a4dc4f88d08d0acbf91a') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d6f5990edefe485f92e6cf9311c3121a DependenciesID=5573be6a4358b667cde6b4c310b39510 StaticDependenciesID=9796c69b55d219207daa557addd73dda 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:28:52.8134039Z
+  Time since last request: 0.0009245 seconds.
+  importAddress: GUID: adc68a9ad5e38184cbd049783c091e74 - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/Lighting/VolumetricClouds/VolumetricCloudsDenoising.hlsl - Importer: PreviewImporter
+Importing 'GUID: adc68a9ad5e38184cbd049783c091e74 - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/Lighting/VolumetricClouds/VolumetricCloudsDenoising.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: adc68a9ad5e38184cbd049783c091e74' -> (Import Result ID: 'e505bcbf16f966f841e41be75b455efa') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=78f52227dd33c1e933082fbbb947b1ee DependenciesID=3d244e53e837d7c6b8a65a48bdb4089a StaticDependenciesID=3ffa94b0880014dbb7e2ced39495f489 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:28:52.8398041Z
+  Time since last request: 0.0007306 seconds.
+  importAddress: GUID: 2bee02dba23f2b94385650fc4bf98136 - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/Lighting/VolumetricClouds/VolumetricCloudsDef.cs.hlsl - Importer: PreviewImporter
+Importing 'GUID: 2bee02dba23f2b94385650fc4bf98136 - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/Lighting/VolumetricClouds/VolumetricCloudsDef.cs.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2bee02dba23f2b94385650fc4bf98136' -> (Import Result ID: 'dcea77a7d45d1ff6e5fe5e0bf3e826ab') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=71cbb540b783e15c998bcd9a63cbc791 DependenciesID=a4badfb2b8c7cd4426fe7835f4dc2d92 StaticDependenciesID=4f74745f0766a2ca49e7b48a45142c5d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:29:02.7775505Z
+  Time since last request: 9.9088313 seconds.
+  importAddress: GUID: d3512599321bf8044b1f89d074dfbe37 - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/Sky/CloudSystem/CloudLayer/CloudLayerCommon.hlsl - Importer: PreviewImporter
+Importing 'GUID: d3512599321bf8044b1f89d074dfbe37 - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/Sky/CloudSystem/CloudLayer/CloudLayerCommon.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d3512599321bf8044b1f89d074dfbe37' -> (Import Result ID: '4b68152e20ba292b701fd9bd4c34164b') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1d3222f09dc6ee958545bbad91eef1d2 DependenciesID=b41dfbcc70f87ec6e4e1f74802e2a3a7 StaticDependenciesID=858aecea0a0df0ce509f17261e54ccd4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:29:08.5760158Z
+  Time since last request: 5.7729065 seconds.
+  importAddress: GUID: b706a872a0c11b341b0062527fb84933 - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/Sky/CloudUtils.hlsl - Importer: PreviewImporter
+Importing 'GUID: b706a872a0c11b341b0062527fb84933 - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/Sky/CloudUtils.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b706a872a0c11b341b0062527fb84933' -> (Import Result ID: 'e7e4fd7a8040b847155565f2e3257381') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=06d3fb8a9f70f721e1e43efbec915e50 DependenciesID=e805d96b60265d4459cf396ae631e1cc StaticDependenciesID=a84a0defae1280f394d3afc734b7bf4f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:29:20.8337538Z
+  Time since last request: 12.2296053 seconds.
+  importAddress: GUID: 741dbe8b9b61da047acd46226de602aa - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/Lighting/LightLoop/VolumetricCloudsShadowSampling.hlsl - Importer: PreviewImporter
+Importing 'GUID: 741dbe8b9b61da047acd46226de602aa - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/Lighting/LightLoop/VolumetricCloudsShadowSampling.hlsl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 741dbe8b9b61da047acd46226de602aa' -> (Import Result ID: '79d3c3e8fd649e1b23b3c9758d2e9b35') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=76adf0073018861d8fcf121d3fd60080 DependenciesID=e59b4e805182542479e8d594e4013575 StaticDependenciesID=1b63aeabbba2f4b142a508b4f8d60062 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:29:20.859057Z
+  Time since last request: 0.0008246 seconds.
+  importAddress: GUID: f350c5c3b41fd1b408aac9076f96610e - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/Lighting/VolumetricClouds/VolumetricCloudsTraceShadows.compute - Importer: PreviewImporter
+Importing 'GUID: f350c5c3b41fd1b408aac9076f96610e - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/Lighting/VolumetricClouds/VolumetricCloudsTraceShadows.compute - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f350c5c3b41fd1b408aac9076f96610e' -> (Import Result ID: '311662e37a2973cfa0787b2769cc56f5') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e6e1a6e7a24a32e81d4129a2105b897e DependenciesID=74ea4f18ce75dd47f467743ee59969e5 StaticDependenciesID=94414e0be49d8c5e24fed130392465a7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:31:24.5197332Z
+  Time since last request: 123.6362455 seconds.
+  importAddress: GUID: 4970a1401c7b4c5d9c6ae48a83ea31df - Path: Packages/com.unity.ai.assistant/Editor/UI/Styles/AskAssistantButton.uss - Importer: PreviewImporter
+Importing 'GUID: 4970a1401c7b4c5d9c6ae48a83ea31df - Path: Packages/com.unity.ai.assistant/Editor/UI/Styles/AskAssistantButton.uss - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4970a1401c7b4c5d9c6ae48a83ea31df' -> (Import Result ID: '9aad5dfb81de18e26e0d56ea71c1fd87') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ca70111243fdcde6fe89328216c720f3 DependenciesID=f56ead72f2744793b81e81e6ad2e37a0 StaticDependenciesID=6b2f9187cec423c5fcef3feabe26ac3a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:31:24.9423054Z
+  Time since last request: 0.3956827 seconds.
+  importAddress: GUID: 42382485181c7b4429560828f54a2bae - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/BlueSky@2x.png - Importer: PreviewImporter
+Importing 'GUID: 42382485181c7b4429560828f54a2bae - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/BlueSky@2x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 42382485181c7b4429560828f54a2bae' -> (Import Result ID: 'ffdf8a0090b4090ed33d93b031ffb2ca') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0cac231fa42d5c95ebc9d69cd5bf6870 DependenciesID=78975c47bfaedd3eb878fc6bc76216f6 StaticDependenciesID=fc0911ba26a93a66ec11c62fef0c9880 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:31:24.9852555Z
+  Time since last request: 0.0007149 seconds.
+  importAddress: GUID: a615f6de0224d55408b4e74da3b0bac0 - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/RenderPipelineResources/Material/DefaultSkybox.exr - Importer: PreviewImporter
+Importing 'GUID: a615f6de0224d55408b4e74da3b0bac0 - Path: Packages/com.unity.render-pipelines.high-definition/Runtime/RenderPipelineResources/Material/DefaultSkybox.exr - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a615f6de0224d55408b4e74da3b0bac0' -> (Import Result ID: '84c3ebbf435045b2f46f76204c101538') in 0.062 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=efc4eb9735523fe605a3dcde88a2a9cb DependenciesID=58e12d4aeba3d49e3ffe8a33297dc4b0 StaticDependenciesID=44a8f05d48aebdc1f7f7ace24d035d4d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:31:25.0769706Z
+  Time since last request: 0.0000435 seconds.
+  importAddress: GUID: 76c10465276fcb9498b1fd312e3f74ed - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/d_ClearSky.png - Importer: PreviewImporter
+Importing 'GUID: 76c10465276fcb9498b1fd312e3f74ed - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/d_ClearSky.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 76c10465276fcb9498b1fd312e3f74ed' -> (Import Result ID: 'e6073d1775d4a4616689bc7f2d0df73d') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=30669f2dcbf2202c49fd4ef8c274609d DependenciesID=328b603eba777dacfd23bb0010cd8efc StaticDependenciesID=4c28a12e29018707ddc06525a67666fb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:31:25.1298135Z
+  Time since last request: 0.0005164 seconds.
+  importAddress: GUID: 0c24a3ead3381ee4cb4574c5be266d87 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/d_CloudySky.png - Importer: PreviewImporter
+Importing 'GUID: 0c24a3ead3381ee4cb4574c5be266d87 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/d_CloudySky.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0c24a3ead3381ee4cb4574c5be266d87' -> (Import Result ID: 'e64ef7c6dcfa3f2f6f0f7fa3da7af092') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ebacff7b803ea9ab9c32bcb4cf797e1f DependenciesID=5eed41a691d036796e3945378d7856b4 StaticDependenciesID=a4d4083b29e4cdd2fb095a17556ae184 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:31:25.1653072Z
+  Time since last request: 0.0010067 seconds.
+  importAddress: GUID: 490d69b278eff784b85feca736d57389 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/d_ClearSky@2x.png - Importer: PreviewImporter
+Importing 'GUID: 490d69b278eff784b85feca736d57389 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/d_ClearSky@2x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 490d69b278eff784b85feca736d57389' -> (Import Result ID: 'ca49602bd93ca6c6bf17446bea2db924') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4fe27c9e3bb4638ea72260a0c7a0c527 DependenciesID=0015087504e96fd4f003f973bd687178 StaticDependenciesID=e9e3573c33ee8219fa72f5731fab6379 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:31:25.1995691Z
+  Time since last request: 0.0008099 seconds.
+  importAddress: GUID: 8991eaef2ed56cc45b9a80b50fbca5e2 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/d_BlueSky.png - Importer: PreviewImporter
+Importing 'GUID: 8991eaef2ed56cc45b9a80b50fbca5e2 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/d_BlueSky.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8991eaef2ed56cc45b9a80b50fbca5e2' -> (Import Result ID: 'd49fae34f847c8d82c730806a814934f') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=acb3b9d93669849e97b68842f882d0d1 DependenciesID=8e8bc6aa6aea8f7b389c120bcf606f26 StaticDependenciesID=6da11b51c30f6f6d98e9b254614e38fa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:31:25.2325432Z
+  Time since last request: 0.0007159 seconds.
+  importAddress: GUID: a543c2d2147884347a1846e862efa72f - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/d_BrightSky.png - Importer: PreviewImporter
+Importing 'GUID: a543c2d2147884347a1846e862efa72f - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/d_BrightSky.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a543c2d2147884347a1846e862efa72f' -> (Import Result ID: 'a01e1e2bc98c10f69a2ca9a4d622a340') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=44ba0c37a38959d91329f7a5fc098455 DependenciesID=276267bc3c76386b894606a2a684c1e5 StaticDependenciesID=077ac0bfea8028d02143c57bccc6460c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:31:25.2655774Z
+  Time since last request: 0.0006083 seconds.
+  importAddress: GUID: db0321d865208c648ae843f39ab69004 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/ClearSky.png - Importer: PreviewImporter
+Importing 'GUID: db0321d865208c648ae843f39ab69004 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/ClearSky.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: db0321d865208c648ae843f39ab69004' -> (Import Result ID: '67b898d1707c16a82f8c3885394007aa') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7aba73bb99a8ef349ed7a5f9e0cb8cca DependenciesID=fe3e6d2c8bfec480fda92531d8679198 StaticDependenciesID=e3b971f1d50a7c0e407199ead4c676ab 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-10-06T22:31:25.2969143Z
+  Time since last request: 0.0006939 seconds.
+  importAddress: GUID: a01d783415aa03a449e3408eb92d8505 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/ClearSky@2x.png - Importer: PreviewImporter
+Importing 'GUID: a01d783415aa03a449e3408eb92d8505 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/LightUnitIcons/ClearSky@2x.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a01d783415aa03a449e3408eb92d8505' -> (Import Result ID: '311e16dc2fee872817acf1681ec2b013') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0aed573e3d521712c93849ac07462b22 DependenciesID=35bd4b9f1d135ec4e9767a6d831d2c7e StaticDependenciesID=36b65a2aae5aafcefe5476fcc24fd7a1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

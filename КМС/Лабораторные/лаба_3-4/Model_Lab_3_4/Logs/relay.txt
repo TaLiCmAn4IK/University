@@ -1,0 +1,93 @@
+[2026-10-06T20:40:05.314Z] [INFO] relay.startup port=9001 mcpClientPort=9002 editorPid=4120
+[2026-10-06T20:40:05.315Z] [INFO] log === RELAY SERVER STARTED === (unity-ai-relay v1.0.12-build.99)
+[2026-10-06T20:40:05.328Z] [INFO] log TLS trust: NODE_USE_SYSTEM_CA=on systemCAs=98 bundledCAs=145
+[2026-10-06T20:40:05.328Z] [INFO] log Starting relay server...
+[2026-10-06T20:40:05.328Z] [INFO] log Command line arguments: ["bun","B:/~BUN/root/relay_win.exe","--relay","--port","9001","--mcp-client-port","9002","--editor-pid","4120","--shutdown-delay","180","--log-dir","D:\\Документы 2026\\Документы\\КМС\\Лабораторные\\лаба_3-4\\Model_Lab_3_4\\Logs"]
+[2026-10-06T20:40:05.328Z] [INFO] log Parsed config: {"port":9001,"mcpClientPort":9002,"editorPid":"4120","shutdownDelaySeconds":180}
+[2026-10-06T20:40:05.329Z] [INFO] log Initializing relay components...
+[2026-10-06T20:40:05.329Z] [INFO] log Creating RelayEditor...
+[2026-10-06T20:40:05.335Z] [INFO] log WebSocket server started
+[2026-10-06T20:40:05.335Z] [INFO] log Relay server initialization completed
+[2026-10-06T20:40:05.340Z] [INFO] log MCP Client initialized at port: 9002
+[2026-10-06T20:40:05.348Z] [WARN] log [shell-env] Shell environment did not contain a PATH variable
+[2026-10-06T20:40:05.366Z] [INFO] log Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-10-06T20:40:05.837Z] [INFO] log Unity client connected with ID: editor-4120-u255rs (relay 1.0.12-build.99)
+[2026-10-06T20:40:05.838Z] [INFO] connection.established clientId=editor-4120-u255rs port=9001
+[2026-10-06T20:41:10.967Z] [INFO] log Domain reload signal received from client editor-4120-u255rs
+[2026-10-06T20:41:10.968Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-10-06T20:41:10.968Z] [DEBUG] acp.queue.pause depth=0
+[2026-10-06T20:41:11.524Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-10-06T20:41:11.525Z] [DEBUG] acp.queue.pause depth=0
+[2026-10-06T20:41:11.525Z] [INFO] log Client disconnected - blocking and caching for recovery
+[2026-10-06T20:41:11.525Z] [WARN] connection.lost clientId=null
+[2026-10-06T20:41:11.525Z] [WARN] log Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-10-06T20:41:11.525Z] [INFO] log Auto-shutdown timer started due to client disconnection
+[2026-10-06T20:41:20.968Z] [DEBUG] log Relay->Editor communication is unblocked
+[2026-10-06T20:41:20.969Z] [INFO] log Unity client connected with ID: editor-4120-wtabi3 (relay 1.0.12-build.99)
+[2026-10-06T20:41:20.969Z] [INFO] connection.established clientId=editor-4120-wtabi3 port=9001
+[2026-10-06T20:42:05.178Z] [INFO] log Domain reload signal received from client editor-4120-wtabi3
+[2026-10-06T20:42:05.178Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-10-06T20:42:05.179Z] [DEBUG] acp.queue.pause depth=0
+[2026-10-06T20:42:05.617Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-10-06T20:42:05.618Z] [DEBUG] acp.queue.pause depth=0
+[2026-10-06T20:42:05.618Z] [INFO] log Client disconnected - blocking and caching for recovery
+[2026-10-06T20:42:05.619Z] [WARN] connection.lost clientId=null
+[2026-10-06T20:42:05.620Z] [WARN] log Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-10-06T20:42:05.620Z] [INFO] log Auto-shutdown timer started due to client disconnection
+[2026-10-06T20:42:11.915Z] [DEBUG] log Relay->Editor communication is unblocked
+[2026-10-06T20:42:11.916Z] [INFO] log Unity client connected with ID: editor-4120-xqlt0d (relay 1.0.12-build.99)
+[2026-10-06T20:42:11.916Z] [INFO] connection.established clientId=editor-4120-xqlt0d port=9001
+[2026-10-06T21:18:56.493Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-10-06T21:18:56.485Z] [INFO] log Domain reload signal received from client editor-4120-xqlt0d
+[2026-10-06T21:18:56.494Z] [DEBUG] acp.queue.pause depth=0
+[2026-10-06T21:18:57.218Z] [DEBUG] acp.queue.pause depth=0
+[2026-10-06T21:18:57.217Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-10-06T21:18:57.218Z] [INFO] log Client disconnected - blocking and caching for recovery
+[2026-10-06T21:18:57.218Z] [WARN] connection.lost clientId=null
+[2026-10-06T21:18:57.219Z] [WARN] log Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-10-06T21:18:57.223Z] [INFO] log Auto-shutdown timer started due to client disconnection
+[2026-10-06T21:19:12.157Z] [DEBUG] log Relay->Editor communication is unblocked
+[2026-10-06T21:19:12.158Z] [INFO] log Unity client connected with ID: editor-4120-v9wuo1 (relay 1.0.12-build.99)
+[2026-10-06T21:19:12.160Z] [INFO] connection.established clientId=editor-4120-v9wuo1 port=9001
+[2026-10-06T21:41:15.137Z] [INFO] log Domain reload signal received from client editor-4120-v9wuo1
+[2026-10-06T21:41:15.137Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-10-06T21:41:15.137Z] [DEBUG] acp.queue.pause depth=0
+[2026-10-06T21:41:15.694Z] [DEBUG] log Relay->Editor communication is blocked
+[2026-10-06T21:41:15.694Z] [DEBUG] acp.queue.pause depth=0
+[2026-10-06T21:41:15.695Z] [INFO] log Client disconnected - blocking and caching for recovery
+[2026-10-06T21:41:15.695Z] [WARN] connection.lost clientId=null
+[2026-10-06T21:41:15.695Z] [WARN] log Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[2026-10-06T21:41:15.695Z] [INFO] log Auto-shutdown timer started due to client disconnection
+[2026-10-06T21:43:32.206Z] [DEBUG] log Relay->Editor communication is unblocked
+[2026-10-06T21:43:32.206Z] [INFO] log Unity client connected with ID: editor-4120-zec5ao (relay 1.0.12-build.99)
+[2026-10-06T21:43:32.207Z] [INFO] connection.established clientId=editor-4120-zec5ao port=9001
+[2026-10-06T21:56:43.142Z] [DEBUG] log [SharedTask] get preferences: starting new task
+[2026-10-06T21:56:43.310Z] [DEBUG] log [GatewayPrefs] seeded preferences with user's environment {"Claude Code":{},"Codex":{},"Gemini":{}}
+[2026-10-06T21:56:43.348Z] [DEBUG] message.received type=gateway/providers_request
+[2026-10-06T21:56:43.387Z] [DEBUG] log [cursor] getCursorPostInstall: loginExec command="agent"
+[2026-10-06T21:56:43.584Z] [DEBUG] log [provider-version] Fetched versions: [{"id":"codex","version":"0.9.5","isCustom":true},{"id":"gemini","isCustom":true}]
+[2026-10-06T21:56:43.585Z] [DEBUG] log Sent provider versions: 2 providers
+[2026-10-06T21:56:43.587Z] [DEBUG] log [GatewayPrefs] getPreferences completed successfully with 4 providers (persisted=false)
+[2026-10-06T21:56:43.679Z] [DEBUG] log [provider-version] Fetched versions: [{"id":"codex","version":"0.9.5","isCustom":true},{"id":"gemini","isCustom":true}]
+[2026-10-06T21:56:43.679Z] [DEBUG] log [GatewayPrefs] Emitted PreferencesUpdated with 2 versions
+[2026-10-06T22:45:14.334Z] [INFO] log Shutdown request received from client editor-4120-zec5ao
+[2026-10-06T22:45:14.344Z] [INFO] log Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client
+[2026-10-06T22:45:14.347Z] [INFO] log Shutdown: Initiating graceful shutdown: Shutdown requested by client
+[2026-10-07T06:39:38.822Z] [INFO] relay.startup port=9001 mcpClientPort=9002 editorPid=1816
+[2026-10-07T06:39:38.823Z] [INFO] log === RELAY SERVER STARTED === (unity-ai-relay v1.0.12-build.99)
+[2026-10-07T06:39:38.834Z] [INFO] log TLS trust: NODE_USE_SYSTEM_CA=on systemCAs=98 bundledCAs=145
+[2026-10-07T06:39:38.834Z] [INFO] log Starting relay server...
+[2026-10-07T06:39:38.834Z] [INFO] log Command line arguments: ["bun","B:/~BUN/root/relay_win.exe","--relay","--port","9001","--mcp-client-port","9002","--editor-pid","1816","--shutdown-delay","180","--log-dir","D:\\Документы 2026\\Документы\\КМС\\Лабораторные\\лаба_3-4\\Model_Lab_3_4\\Logs"]
+[2026-10-07T06:39:38.835Z] [INFO] log Parsed config: {"port":9001,"mcpClientPort":9002,"editorPid":"1816","shutdownDelaySeconds":180}
+[2026-10-07T06:39:38.835Z] [INFO] log Initializing relay components...
+[2026-10-07T06:39:38.836Z] [INFO] log Creating RelayEditor...
+[2026-10-07T06:39:38.842Z] [INFO] log WebSocket server started
+[2026-10-07T06:39:38.843Z] [INFO] log Relay server initialization completed
+[2026-10-07T06:39:38.843Z] [INFO] log MCP Client initialized at port: 9002
+[2026-10-07T06:39:38.854Z] [WARN] log [shell-env] Shell environment did not contain a PATH variable
+[2026-10-07T06:39:38.876Z] [INFO] log Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-10-07T06:39:39.362Z] [INFO] log Unity client connected with ID: editor-1816-n24yvw (relay 1.0.12-build.99)
+[2026-10-07T06:39:39.363Z] [INFO] connection.established clientId=editor-1816-n24yvw port=9001
+[2026-10-07T07:07:29.426Z] [INFO] log Shutdown request received from client editor-1816-n24yvw
+[2026-10-07T07:07:29.428Z] [INFO] log Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client
+[2026-10-07T07:07:29.428Z] [INFO] log Shutdown: Initiating graceful shutdown: Shutdown requested by client

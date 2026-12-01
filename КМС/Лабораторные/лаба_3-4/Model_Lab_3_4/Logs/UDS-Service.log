@@ -1,0 +1,36 @@
+
+Server arguments:
+  --memory-size 1073741824
+  --shared-postfix 79111a389dd6afe3364497b8d0bee7ca
+  --working-directory Library/DataStore
+  --silent-console
+  --shutdown-grace 0
+  --client-process-check 0
+  --uds-log-file D:/Документы 2026/Документы/КМС/Лабораторные/лаба_3-4/Model_Lab_3_4/Logs/UDS-Service.log
+  --debug-log 2
+  -name
+  Unity.DataStore
+
+Initialising UDS system complete:
+  - System type: Service
+  - Resource namespace: 79111a389dd6afe3364497b8d0bee7ca
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+Starting Unity Data Store Application
+[Error] Failed to remove data for hash 8d7f8c1fc2cbb8da65be2dd120f6ce08. Failure received from service
+0x00007ff73caac665 (Unity.DataStore) uds_wait_handle_complete
+0x00007ff73ca6fe85 (Unity.DataStore) uds_cleanup
+0x00007ff73ca5ee6f (Unity.DataStore) 
+0x00007ff73ca600bd (Unity.DataStore) 
+0x00007ff73ca47395 (Unity.DataStore) 
+0x00007ff73ca4681a (Unity.DataStore) 
+0x00007ff73ca46aff (Unity.DataStore) 
+0x00007ff73ca428b5 (Unity.DataStore) 
+0x00007ff73cac80e4 (Unity.DataStore) uds_wait_handle_complete
+0x00007ffc6743cd87 (KERNEL32) BaseThreadInitThunk
+0x00007ffc68a2caec (ntdll) RtlUserThreadStart
+
+Unity Data Store Application Complete
+Shut down UDS service system complete

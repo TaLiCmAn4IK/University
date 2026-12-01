@@ -1,0 +1,98 @@
+[2026-10-07T06:38:58.129Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.4f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 1816 --ipc-path Unity-Upm-1816 -l 2 --log-file 'D:\\Документы 2026\\Документы\\КМС\\Лабораторные\\лаба_3-4\\Model_Lab_3_4/Logs/upm.log'
+[2026-10-07T06:38:58.164Z][INFO] IPC server started (IPC path=Unity-Upm-1816).
+[2026-10-07T06:38:58.164Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-1816.
+[2026-10-07T06:39:08.585Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-07T06:39:08.712Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-10-07T06:39:08.727Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-07T06:39:09.508Z][INFO] config:project:get-registries --> 200 (796 ms)
+[2026-10-07T06:39:09.652Z][INFO] project:list-packages --> 200 (1068 ms)
+[2026-10-07T06:39:09.654Z][INFO] project:list-packages --> 200 (927 ms)
+[2026-10-07T06:39:27.662Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-07T06:39:27.711Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-07T06:39:27.863Z][INFO] project:list-packages --> 200 (201 ms)
+[2026-10-07T06:39:27.919Z][INFO] project:list-packages --> 200 (208 ms)
+[2026-10-07T06:39:29.377Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-07T06:39:29.542Z][INFO] project:list-packages --> 200 (165 ms)
+[2026-10-07T06:39:30.181Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-10-07T06:39:30.185Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-10-07T06:39:35.061Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-07T06:39:35.184Z][INFO] project:list-packages --> 200 (123 ms)
+[2026-10-07T06:39:37.266Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ai.assistant"
+}
+[2026-10-07T06:39:38.887Z][INFO] packages:get-packageinfo --> 200 (1621 ms)
+[2026-10-07T06:39:40.765Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-07T06:39:42.712Z][INFO] project:list-packages --> 200 (1947 ms)
+[2026-10-07T06:50:12.099Z][INFO] packages:get-all-packageinfo <-- Request received
+params: {}
+[2026-10-07T06:50:12.115Z][INFO] packages:get-all-packageinfo <-- Request received
+params: {}
+[2026-10-07T06:50:12.134Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-07T06:50:12.152Z][INFO] packages:get-all-packageinfo <-- Request received
+params: {}
+[2026-10-07T06:50:12.165Z][INFO] packages:get-all-packageinfo <-- Request received
+params: {}
+[2026-10-07T06:50:12.167Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-07T06:50:14.667Z][INFO] packages:get-all-packageinfo --> 200 (2552 ms)
+[2026-10-07T06:50:14.987Z][INFO] packages:get-all-packageinfo --> 200 (2822 ms)
+[2026-10-07T06:50:15.773Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.addressables@2.11.2"
+}
+[2026-10-07T06:50:15.776Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ads.ios-support@1.0.1"
+}
+[2026-10-07T06:50:15.777Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.polyspatial.extensions@3.2.2"
+}
+[2026-10-07T06:50:15.778Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.polyspatial.visionos@3.2.2"
+}
+[2026-10-07T06:50:15.779Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.project-auditor-rules@1.0.3"
+}
+[2026-10-07T06:50:15.853Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.scriptablebuildpipeline@3.0.3"
+}
+[2026-10-07T06:50:15.855Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.friends@1.1.1"
+}
+[2026-10-07T06:50:15.856Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.moderation@1.0.2"
+}
+[2026-10-07T06:50:15.857Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.visionos@3.2.2"
+}
+[2026-10-07T06:50:16.725Z][INFO] packages:get-packageinfo --> 200 (870 ms)
+[2026-10-07T06:50:16.726Z][INFO] packages:get-packageinfo --> 200 (870 ms)
+[2026-10-07T06:50:17.200Z][INFO] packages:get-packageinfo --> 200 (1424 ms)
+[2026-10-07T06:50:17.443Z][INFO] packages:get-packageinfo --> 200 (1669 ms)
+[2026-10-07T06:50:17.485Z][INFO] packages:get-packageinfo --> 200 (1706 ms)
+[2026-10-07T06:50:17.550Z][INFO] packages:get-packageinfo --> 200 (1773 ms)
+[2026-10-07T06:50:17.625Z][INFO] packages:get-packageinfo --> 200 (1847 ms)
+[2026-10-07T06:50:17.808Z][INFO] packages:get-packageinfo --> 200 (1955 ms)
+[2026-10-07T06:50:17.989Z][INFO] packages:get-packageinfo --> 200 (2132 ms)
+[2026-10-07T06:50:18.285Z][INFO] packages:get-all-packageinfo --> 200 (6133 ms)
+[2026-10-07T06:50:18.311Z][INFO] packages:get-all-packageinfo --> 200 (6212 ms)
+[2026-10-07T06:50:19.110Z][INFO] project:list-packages --> 200 (6943 ms)
+[2026-10-07T06:50:19.113Z][INFO] project:list-packages --> 200 (6980 ms)
