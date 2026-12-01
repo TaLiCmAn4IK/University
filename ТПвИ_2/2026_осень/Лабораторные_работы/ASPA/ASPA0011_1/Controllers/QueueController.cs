@@ -18,7 +18,6 @@ public class QueueController : ControllerBase
         _logger.LogTrace(1007, "Создан экземпляр QueueController");
     }
 
-    // POST /api/queue
     [HttpPost]
     public async Task<IActionResult> HandleQueueOperation([FromBody] QueueRequest request)
     {
@@ -28,12 +27,11 @@ public class QueueController : ControllerBase
         if (!exists)
         {
             _logger.LogError(4044, "Операция очереди отклонена: канал {id} не существует", request.Id);
-            return NotFound(); // Status 404
+            return NotFound();
         }
 
         string cmd = request.Command.ToLower();
 
-        // 1. Операция ENQUEUE (Поставить в очередь)
         if (cmd == "enqueue")
         {
             if (string.IsNullOrEmpty(request.Data))
@@ -48,35 +46,33 @@ public class QueueController : ControllerBase
 
                 _logger.LogDebug(1101, "Сообщение успешно добавлено в канал {id}", request.Id);
 
-                return Ok(new QueueItem { Id = request.Id, Data = request.Data }); // Status 200
+                return Ok(new QueueItem { Id = request.Id, Data = request.Data });
             }
             catch (TimeoutException ex)
             {
                 _logger.LogWarning(3004, "Истекло время ожидания WaitEnqueue: {Message}", ex.Message);
-                return StatusCode(408, ex.Message); // Request Timeout
+                return StatusCode(408, ex.Message);
             }
         }
 
-        // 2. Операция DEQUEUE (Извлечь из очереди)
         if (cmd == "dequeue")
         {
             var data = await _channelService.DequeueMessageAsync(request.Id);
             if (data == null)
             {
-                return NoContent(); // Очередь пуста
+                return NoContent();
             }
 
             _logger.LogDebug(1102, "Сообщение извлечено (dequeue) из канала {id}", request.Id);
             return Ok(new QueueItem { Id = request.Id, Data = data });
         }
 
-        // 3. Операция PEEK (Прочитать первый без извлечения)
         if (cmd == "peek")
         {
             var data = _channelService.PeekMessage(request.Id);
             if (data == null)
             {
-                return NoContent(); // Очередь пуста
+                return NoContent();
             }
 
             _logger.LogDebug(1103, "Выполнен просмотр (peek) первого сообщения в канале {id}", request.Id);
@@ -86,5 +82,3 @@ public class QueueController : ControllerBase
         return BadRequest("Неподдерживаемая команда очереди. Используйте 'enqueue', 'dequeue' или 'peek'.");
     }
 }
-// Теперь создадим второй контроллер,
-// который будет отвечать за операции с самими сообщениями внутри каналов

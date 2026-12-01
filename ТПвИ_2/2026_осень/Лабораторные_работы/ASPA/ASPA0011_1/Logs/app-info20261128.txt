@@ -1,0 +1,20 @@
+[2026-11-28 08:25:30] [VRB] EventId: { Id: 1001 } - Создан экземпляр ChannelsController
+[2026-11-28 08:25:30] [VRB] EventId: { Id: 1004 } - Вызов метода CreateChannel (POST /api/channels) с командой new
+[2026-11-28 08:25:30] [INF] EventId: { Id: 2001 } - Создан новый канал. ID: "08727fc9-9c00-4d4d-9522-c0f6295d8674", Имя: Test, Состояние: ACTIVE
+[2026-11-28 08:27:36] [VRB] EventId: { Id: 1001 } - Создан экземпляр ChannelsController
+[2026-11-28 08:27:36] [VRB] EventId: { Id: 1004 } - Вызов метода CreateChannel (POST /api/channels) с командой new
+[2026-11-28 08:27:36] [INF] EventId: { Id: 2001 } - Создан новый канал. ID: "8846739c-67b3-4d40-987c-5a09392b9ee4", Имя: Test, Состояние: ACTIVE
+[2026-11-28 08:27:44] [VRB] EventId: { Id: 1001 } - Создан экземпляр ChannelsController
+[2026-11-28 08:27:44] [VRB] EventId: { Id: 1002 } - Вызов метода GetChannels (GET /api/channels)
+[2026-11-28 08:28:56] [VRB] EventId: { Id: 1001 } - Создан экземпляр ChannelsController
+[2026-11-28 08:28:57] [VRB] EventId: { Id: 1002 } - Вызов метода GetChannels (GET /api/channels)
+[2026-11-28 08:29:42] [VRB] EventId: { Id: 1001 } - Создан экземпляр ChannelsController
+[2026-11-28 08:29:42] [VRB] EventId: { Id: 1004 } - Вызов метода CreateChannel (POST /api/channels) с командой enqueue
+[2026-11-28 08:29:42] [WRN] EventId: { Id: 3001 } - Получена неверная команда создания канала: enqueue
+[2026-11-28 08:29:55] [VRB] EventId: { Id: 1007 } - Создан экземпляр QueueController
+[2026-11-28 08:29:55] [VRB] EventId: { Id: 1008 } - Вызов метода HandleQueueOperation (POST /api/queue) для канала "8846739c-67b3-4d40-987c-5a09392b9ee4", команда enqueue
+[2026-11-28 08:29:55] [DBG] EventId: { Id: 1101 } - Сообщение успешно добавлено в канал "8846739c-67b3-4d40-987c-5a09392b9ee4"
+[2026-11-28 08:30:24] [VRB] EventId: { Id: 1007 } - Создан экземпляр QueueController
+[2026-11-28 08:30:42] [VRB] EventId: { Id: 1007 } - Создан экземпляр QueueController
+[2026-11-28 08:30:42] [VRB] EventId: { Id: 1008 } - Вызов метода HandleQueueOperation (POST /api/queue) для канала "8846739c-67b3-4d40-987c-5a09392b9ee4", команда peek
+[2026-11-28 08:30:42] [DBG] EventId: { Id: 1103 } - Выполнен просмотр (peek) первого сообщения в канале "8846739c-67b3-4d40-987c-5a09392b9ee4"

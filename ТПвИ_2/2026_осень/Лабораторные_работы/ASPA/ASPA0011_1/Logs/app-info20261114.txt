@@ -1,0 +1,14 @@
+[2026-11-14 07:56:23] [VRB] EventId: { Id: 1001 } - Создан экземпляр ChannelsController
+[2026-11-14 07:56:23] [VRB] EventId: { Id: 1002 } - Вызов метода GetChannels (GET /api/channels)
+[2026-11-14 07:56:47] [VRB] EventId: { Id: 1001 } - Создан экземпляр ChannelsController
+[2026-11-14 07:56:47] [VRB] EventId: { Id: 1004 } - Вызов метода CreateChannel (POST /api/channels) с командой new
+[2026-11-14 07:56:47] [INF] EventId: { Id: 2001 } - Создан новый канал. ID: "fa44a059-da03-461f-bc1a-39e57fa4e9f7", Имя: TestChannel, Состояние: ACTIVE
+[2026-11-14 07:57:35] [VRB] EventId: { Id: 1007 } - Создан экземпляр QueueController
+[2026-11-14 07:57:35] [VRB] EventId: { Id: 1008 } - Вызов метода HandleQueueOperation (POST /api/queue) для канала "fa44a059-da03-461f-bc1a-39e57fa4e9f7", команда enqueue
+[2026-11-14 07:57:35] [DBG] EventId: { Id: 1101 } - Сообщение успешно добавлено в канал "fa44a059-da03-461f-bc1a-39e57fa4e9f7"
+[2026-11-14 07:57:52] [VRB] EventId: { Id: 1007 } - Создан экземпляр QueueController
+[2026-11-14 07:57:52] [VRB] EventId: { Id: 1008 } - Вызов метода HandleQueueOperation (POST /api/queue) для канала "fa44a059-da03-461f-bc1a-39e57fa4e9f7", команда peek
+[2026-11-14 07:57:52] [DBG] EventId: { Id: 1103 } - Выполнен просмотр (peek) первого сообщения в канале "fa44a059-da03-461f-bc1a-39e57fa4e9f7"
+[2026-11-14 07:58:01] [VRB] EventId: { Id: 1007 } - Создан экземпляр QueueController
+[2026-11-14 07:58:01] [VRB] EventId: { Id: 1008 } - Вызов метода HandleQueueOperation (POST /api/queue) для канала "fa44a059-da03-461f-bc1a-39e57fa4e9f7", команда dequeue
+[2026-11-14 07:58:01] [DBG] EventId: { Id: 1102 } - Сообщение извлечено (dequeue) из канала "fa44a059-da03-461f-bc1a-39e57fa4e9f7"

@@ -6,29 +6,22 @@ namespace ASPA0011_1.Services;
 
 public class ChannelService
 {
-    // Класс-обертка, чтобы хранить метаданные канала вместе с самой очередью System.Threading.Channels
     private class ChannelWrapper
     {
         public ChannelInfo Info { get; set; } = null!;
         public Channel<string> MessageChannel { get; set; } = null!;
-        // Используем ConcurrentQueue параллельно для операции "peek" (посмотреть без извлечения),
-        // так как стандартный Channel<T> не поддерживает встроенный Peek.
         public ConcurrentQueue<string> PeekQueue { get; set; } = new();
     }
 
-    // Потокобезопасный словарь для хранения всех каналов в памяти приложения
     private readonly ConcurrentDictionary<Guid, ChannelWrapper> _channels = new();
 
-    // Системный параметр максимального времени ожидания (в секундах) по заданию
     public int WaitEnqueue { get; set; } = 10;
 
-    // GET /api/channels - Получить перечень всех каналов
     public IEnumerable<ChannelInfo> GetAllChannels()
     {
         return _channels.Values.Select(c => c.Info).ToList();
     }
 
-    // GET /api/channels/{guid} - Получить данные о конкретном канале
     public ChannelInfo? GetChannelById(Guid id)
     {
         if (_channels.TryGetValue(id, out var wrapper))
@@ -38,7 +31,6 @@ public class ChannelService
         return null;
     }
 
-    // POST /api/channels - Создать канал (JSON-2)
     public ChannelInfo CreateChannel(string name, string description, string initialState)
     {
         var id = Guid.NewGuid();
@@ -50,7 +42,6 @@ public class ChannelService
             State = initialState.ToUpper() == "CLOSED" ? "CLOSED" : "ACTIVE"
         };
 
-        // Создаем неограниченный канал для JSON-сообщений
         var msgChannel = Channel.CreateUnbounded<string>(new UnboundedChannelOptions
         {
             SingleReader = false,
@@ -63,7 +54,6 @@ public class ChannelService
             MessageChannel = msgChannel
         };
 
-        // Если при создании состояние сразу CLOSED, закрываем запись в канал
         if (info.State == "CLOSED")
         {
             wrapper.MessageChannel.Writer.Complete();
@@ -73,13 +63,12 @@ public class ChannelService
         return info;
     }
 
-    // PUT /api/channels - Изменить состояние (Команды close / open)
     public bool CloseChannel(Guid id)
     {
         if (_channels.TryGetValue(id, out var wrapper) && wrapper.Info.State != "CLOSED")
         {
             wrapper.Info.State = "CLOSED";
-            wrapper.MessageChannel.Writer.Complete(); // Больше писать в канал нельзя
+            wrapper.MessageChannel.Writer.Complete();
             return true;
         }
         return false;
@@ -90,12 +79,8 @@ public class ChannelService
         if (_channels.TryGetValue(id, out var wrapper) && wrapper.Info.State != "ACTIVE")
         {
             wrapper.Info.State = "ACTIVE";
-            // Пересоздаем канал, так как закрытый однажды Writer нельзя открыть заново
             var newMsgChannel = Channel.CreateUnbounded<string>();
             wrapper.MessageChannel = newMsgChannel;
-
-            // Если в PeekQueue оставались элементы, их нужно перенести в новый канал
-            // (в рамках учебной лабы упростим: открываем чистый рабочий Writer)
             return true;
         }
         return false;
@@ -117,7 +102,6 @@ public class ChannelService
         }
     }
 
-    // DELETE /api/channels - Удаление каналов
     public bool DeleteChannel(Guid id)
     {
         return _channels.TryRemove(id, out _);
@@ -137,56 +121,44 @@ public class ChannelService
         }
     }
 
-    // Вспомогательный метод проверки: существует ли канал и открыт ли он
     public (bool exists, bool isActive) GetChannelStatus(Guid id)
     {
         if (!_channels.TryGetValue(id, out var wrapper)) return (false, false);
         return (true, wrapper.Info.State == "ACTIVE");
     }
 
-    // === ОПЕРАЦИИ С ОЧЕРЕДЬЮ (POST /api/queue) ===
-
-    // Enqueue - поставить в очередь
     public async Task<bool> EnqueueMessageAsync(Guid id, string jsonData)
     {
         if (!_channels.TryGetValue(id, out var wrapper)) return false;
 
-        // Создаем задачу записи с таймаутом WaitEnqueue
         using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(WaitEnqueue));
         try
         {
-            // Записываем данные в System.Threading.Channels
             await wrapper.MessageChannel.Writer.WriteAsync(jsonData, cts.Token);
-            // Дублируем в PeekQueue для возможности просмотра без извлечения
             wrapper.PeekQueue.Enqueue(jsonData);
             return true;
         }
         catch (OperationCanceledException)
         {
-            // Сработает, если истечет время WaitEnqueue
             throw new TimeoutException($"Превышено время ожидания WaitEnqueue ({WaitEnqueue} сек) для канала {id}");
         }
     }
 
-    // Dequeue - извлечь из очереди
     public async Task<string?> DequeueMessageAsync(Guid id)
     {
         if (!_channels.TryGetValue(id, out var wrapper)) return null;
 
-        // Читаем из основного канала асинхронно
         if (await wrapper.MessageChannel.Reader.WaitToReadAsync())
         {
             if (wrapper.MessageChannel.Reader.TryRead(out var item))
             {
-                // Удаляем этот же элемент из Peek-очереди, чтобы сохранять синхронность
                 wrapper.PeekQueue.TryDequeue(out _);
                 return item;
             }
         }
-        return null; // Очередь пуста
+        return null;
     }
 
-    // Peek - посмотреть первый элемент без удаления
     public string? PeekMessage(Guid id)
     {
         if (!_channels.TryGetValue(id, out var wrapper)) return null;
@@ -195,8 +167,6 @@ public class ChannelService
         {
             return item;
         }
-        return null; // Очередь пуста
+        return null;
     }
 }
-// он реализует потокобезопасное создание каналов,
-// закрытие, открытие, удаление, а также операции enqueue, dequeue и peek

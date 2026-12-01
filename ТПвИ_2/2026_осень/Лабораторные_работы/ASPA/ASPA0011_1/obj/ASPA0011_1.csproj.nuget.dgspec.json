@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Документы 2026\\Документы\\Технологии программирования_2\\2026_осень\\Лабораторные_работы\\ASPA\\ASPA0011_1\\ASPA0011_1.csproj": {}
+    "D:\\Документы 2026\\University\\ТПвИ_2\\2026_осень\\Лабораторные_работы\\ASPA\\ASPA0011_1\\ASPA0011_1.csproj": {}
   },
   "projects": {
-    "D:\\Документы 2026\\Документы\\Технологии программирования_2\\2026_осень\\Лабораторные_работы\\ASPA\\ASPA0011_1\\ASPA0011_1.csproj": {
+    "D:\\Документы 2026\\University\\ТПвИ_2\\2026_осень\\Лабораторные_работы\\ASPA\\ASPA0011_1\\ASPA0011_1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Документы 2026\\Документы\\Технологии программирования_2\\2026_осень\\Лабораторные_работы\\ASPA\\ASPA0011_1\\ASPA0011_1.csproj",
+        "projectUniqueName": "D:\\Документы 2026\\University\\ТПвИ_2\\2026_осень\\Лабораторные_работы\\ASPA\\ASPA0011_1\\ASPA0011_1.csproj",
         "projectName": "ASPA0011_1",
-        "projectPath": "D:\\Документы 2026\\Документы\\Технологии программирования_2\\2026_осень\\Лабораторные_работы\\ASPA\\ASPA0011_1\\ASPA0011_1.csproj",
+        "projectPath": "D:\\Документы 2026\\University\\ТПвИ_2\\2026_осень\\Лабораторные_работы\\ASPA\\ASPA0011_1\\ASPA0011_1.csproj",
         "packagesPath": "C:\\Users\\vadim\\.nuget\\packages\\",
-        "outputPath": "D:\\Документы 2026\\Документы\\Технологии программирования_2\\2026_осень\\Лабораторные_работы\\ASPA\\ASPA0011_1\\obj\\",
+        "outputPath": "D:\\Документы 2026\\University\\ТПвИ_2\\2026_осень\\Лабораторные_работы\\ASPA\\ASPA0011_1\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -26,7 +26,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -81,7 +80,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

@@ -15,11 +15,9 @@ public class ChannelsController : ControllerBase
     {
         _channelService = channelService;
         _logger = logger;
-        // Лог уровня Trace при создании контроллера по заданию
         _logger.LogTrace(1001, "Создан экземпляр ChannelsController");
     }
 
-    // GET /api/channels
     [HttpGet]
     public IActionResult GetChannels()
     {
@@ -28,12 +26,11 @@ public class ChannelsController : ControllerBase
 
         if (!channels.Any())
         {
-            return NoContent(); // Status 204
+            return NoContent();
         }
-        return Ok(channels); // Status 200
+        return Ok(channels);
     }
 
-    // GET /api/channels/{guid}
     [HttpGet("{id:guid}")]
     public IActionResult GetChannel(Guid id)
     {
@@ -43,12 +40,11 @@ public class ChannelsController : ControllerBase
         if (channel == null)
         {
             _logger.LogError(4041, "Канал с ID {id} не найден (404 Not Found)", id);
-            return NotFound(); // Status 404
+            return NotFound();
         }
-        return Ok(channel); // Status 200
+        return Ok(channel);
     }
 
-    // POST /api/channels
     [HttpPost]
     public IActionResult CreateChannel([FromBody] ChannelRequest request)
     {
@@ -70,13 +66,12 @@ public class ChannelsController : ControllerBase
 
         if (newChannel.State == "CLOSED")
         {
-            return StatusCode(204, newChannel); // Status 204 (CLOSED) по таблице задания
+            return StatusCode(204, newChannel);
         }
 
-        return StatusCode(201, newChannel); // Status 201 (ACTIVE)
+        return StatusCode(201, newChannel);
     }
 
-    // PUT /api/channels
     [HttpPut]
     public IActionResult UpdateChannels([FromBody] ChannelRequest request)
     {
@@ -84,7 +79,6 @@ public class ChannelsController : ControllerBase
 
         string cmd = request.Command.ToLower();
 
-        // Изменить состояние ВСЕХ каналов
         if (request.Id == null)
         {
             if (cmd == "close")
@@ -100,7 +94,6 @@ public class ChannelsController : ControllerBase
                 return Ok(_channelService.GetAllChannels());
             }
         }
-        // Изменить состояние КОНКРЕТНОГО id-канала
         else
         {
             Guid id = request.Id.Value;
@@ -131,7 +124,6 @@ public class ChannelsController : ControllerBase
         return BadRequest("Неверная комбинация команды или параметров.");
     }
 
-    // DELETE /api/channels
     [HttpDelete]
     public IActionResult DeleteChannels([FromBody] ChannelRequest request)
     {
@@ -142,7 +134,6 @@ public class ChannelsController : ControllerBase
             return BadRequest("Ожидалась команда 'del'.");
         }
 
-        // Если передан конкретный ID (Задание на удаление канала)
         if (request.Id != null)
         {
             Guid id = request.Id.Value;
@@ -157,7 +148,6 @@ public class ChannelsController : ControllerBase
             return Ok(channelToDelete);
         }
 
-        // Если ID не передан, смотрим на состояние (Удалить все или только CLOSED)
         if (request.State?.ToUpper() == "CLOSED")
         {
             _channelService.DeleteClosedChannels();
@@ -172,6 +162,3 @@ public class ChannelsController : ControllerBase
         return Ok(_channelService.GetAllChannels());
     }
 }
-// создать контроллеры, которые будут принимать HTTP-запросы из Postman и вызывать методы
-// нашего ChannelService.По заданию эндпоинты должны возвращать JSON-ответы
-// и строго определенные HTTP-статусы (200, 201, 204, 404)
