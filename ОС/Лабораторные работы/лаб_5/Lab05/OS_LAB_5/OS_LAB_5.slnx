@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lab-05a/Lab-05a.vcxproj" />
+  <Project Path="Lab-05b/Lab-05b.vcxproj" />
+  <Project Path="Lab-05c/Lab-05c.vcxproj" />
+  <Project Path="Lab-05x/Lab-05x.vcxproj" />
+</Solution>
