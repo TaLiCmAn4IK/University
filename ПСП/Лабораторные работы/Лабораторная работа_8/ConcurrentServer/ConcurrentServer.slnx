@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ConcurrentServer/ConcurrentServer.vcxproj" Id="c1ed35b9-2cc4-4905-85fc-23f5c12d271f" />
+  <Project Path="RConsole/RConsole.vcxproj" Id="f6ee5af4-1b46-492c-9c80-5ae470fbe304" />
+  <Project Path="ServiceLibrary/ServiceLibrary.vcxproj" Id="321142ae-39ca-4ba2-86a8-b55315ef9a04" />
+  <Project Path="TestClient/TestClient.vcxproj" Id="25c8dcff-18f0-4c0a-8f51-56294528e1fe" />
+</Solution>
