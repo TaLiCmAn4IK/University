@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OS11_02/OS11_02.vcxproj" Id="40db0e26-625b-4db2-89fd-63ac60e47fe5" />
+  <Project Path="OS11_03/OS11_03.vcxproj" Id="46386106-203d-4b19-a0c8-5a119025e066" />
+  <Project Path="OS11_04/OS11_04.vcxproj" Id="ade88a64-ff5d-4e01-9005-28ae7906a9a7" />
+  <Project Path="OS11_CREATE/OS11_CREATE.vcxproj" Id="eb3e4609-a478-4c7d-b7cd-2232c2d03e2c" />
+  <Project Path="OS11_HTAPI/Лаба 3.vcxproj" Id="7a3d1007-378d-4b70-8014-b7c97d199ba1" />
+  <Project Path="OS11_START/OS11_START.vcxproj" Id="23d7f672-c8cd-4575-853b-ca30ae1c7095" />
+</Solution>

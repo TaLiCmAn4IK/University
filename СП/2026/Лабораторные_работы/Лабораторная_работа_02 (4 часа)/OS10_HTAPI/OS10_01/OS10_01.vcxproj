@@ -140,11 +140,6 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ProjectReference Include="..\OS10_HTAPI\OS10_HTAPI.vcxproj">
-      <Project>{0a0396d1-88b9-44a2-a18c-f620312cd0a2}</Project>
-    </ProjectReference>
-  </ItemGroup>
-  <ItemGroup>
     <ClCompile Include="Element.cpp" />
     <ClCompile Include="HT.cpp" />
     <ClCompile Include="HTHANDLE.cpp" />

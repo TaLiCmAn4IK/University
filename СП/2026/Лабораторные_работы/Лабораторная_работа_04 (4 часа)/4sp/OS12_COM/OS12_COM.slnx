@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OS12_02/OS12_02.vcxproj" Id="3e4d2733-29fd-4b33-88c0-f07417051f3b" />
+  <Project Path="OS12_04/OS12_04.vcxproj" Id="312e19bc-6d3c-4273-a071-e869d0643e25" />
+  <Project Path="OS12_COM/OS12_COM.vcxproj" Id="4db28a1a-3f65-4d9e-bc7d-b6f67e810c25" />
+  <Project Path="OS12_LIB/OS12_LIB.vcxproj" Id="5bc2aa76-652a-455d-8876-d707da37766a" />
+</Solution>

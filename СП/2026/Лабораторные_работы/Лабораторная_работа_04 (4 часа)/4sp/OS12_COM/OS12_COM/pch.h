@@ -1,0 +1,9 @@
+﻿#pragma once
+#include <new>
+#include <windows.h>
+#include <objbase.h>
+#include <Unknwn.h>
+#include <cassert>
+#include "C:\Users\Gventee\Desktop\4sp\OS12_COM\Common/IMultiplier.h"
+#include "C:\Users\Gventee\Desktop\4sp\OS12_COM\Common/IAdder.h"
+#include "C:\Users\Gventee\Desktop\4sp\OS12_COM\Common/OS12_guids.h"

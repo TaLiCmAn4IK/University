@@ -1,7 +1,7 @@
 #include <Windows.h>
 #include <iostream>
 #include "HT.h"
-
+// примитив синхронизации
 int main()
 {
     SetConsoleOutputCP(65001);
