@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "jUYSyayCl1I=",
+  "dgSpecHash": "e2DEa2OP9io=",
   "success": true,
-  "projectFilePath": "D:\\Документы\\ООП C#\\лаба_ООП_9\\лаба_ООП_9\\лаба_ООП_9\\лаба_ООП_9.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "D:\\Документы 2026\\University\\ООП_C#_1\\Лабораторные работы\\лаба_ООП_9\\лаба_ООП_9\\лаба_ООП_9\\лаба_ООП_9.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vadim\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.33\\microsoft.windowsdesktop.app.ref.8.0.33.nupkg.sha512",
+    "C:\\Users\\vadim\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.33\\microsoft.netcore.app.ref.8.0.33.nupkg.sha512",
+    "C:\\Users\\vadim\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.33\\microsoft.aspnetcore.app.ref.8.0.33.nupkg.sha512",
+    "C:\\Users\\vadim\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.33\\microsoft.netcore.app.host.win-x64.8.0.33.nupkg.sha512"
+  ],
   "logs": []
 }
