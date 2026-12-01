@@ -11,7 +11,6 @@ grant create materialized view to PVRCORE;
 grant create table to PVRCORE;
 
 -- Задание 2
--- возрастающая, без ограничений
 create sequence S1
 start with 1000
 increment by 10
@@ -26,7 +25,6 @@ select S1.nextval from dual;
 select S1.currval from dual;
 
 -- Задание 3
--- ограниченная сверху
 create sequence S2
 start with 10
 increment by 10

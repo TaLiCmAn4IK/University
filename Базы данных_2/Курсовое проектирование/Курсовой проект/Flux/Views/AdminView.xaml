@@ -1,0 +1,253 @@
+<UserControl x:Class="Flux.Views.AdminView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:loc="clr-namespace:Flux.Localization">
+
+    <Grid Margin="32,24,32,24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <DockPanel Grid.Row="0" Margin="0,0,0,16">
+            <TextBlock Text="{loc:Loc AdminPanel}" Style="{StaticResource HeroText}"/>
+            <Button Style="{StaticResource IconRefreshButton}" Command="{Binding RefreshCommand}" DockPanel.Dock="Right" HorizontalAlignment="Right"/>
+        </DockPanel>
+
+        <TabControl Grid.Row="1" Background="Transparent" BorderThickness="0">
+            <TabControl.Resources>
+                <Style TargetType="TabItem">
+                    <Setter Property="Background" Value="{StaticResource SurfaceBrush}"/>
+                    <Setter Property="Foreground" Value="{StaticResource TextSecondaryBrush}"/>
+                    <Setter Property="FontWeight" Value="SemiBold"/>
+                    <Setter Property="FontSize" Value="{StaticResource FontSizeNormal}"/>
+                    <Setter Property="Padding" Value="20,10"/>
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="TabItem">
+                                <Border x:Name="Root" Background="{TemplateBinding Background}"
+                                        Padding="{TemplateBinding Padding}" Margin="0,0,2,0"
+                                        BorderBrush="{StaticResource BorderBrush}" BorderThickness="1,1,1,0">
+                                    <ContentPresenter ContentSource="Header"
+                                                      HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                                <ControlTemplate.Triggers>
+                                    <Trigger Property="IsSelected" Value="True">
+                                        <Setter TargetName="Root" Property="Background" Value="{StaticResource AccentBrush}"/>
+                                        <Setter Property="Foreground" Value="#FF101010"/>
+                                    </Trigger>
+                                </ControlTemplate.Triggers>
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </TabControl.Resources>
+
+            <!-- ======================= ИГРОКИ ======================= -->
+            <TabItem Header="{loc:Loc Users}">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Поле фильтра -->
+                    <Border Grid.Row="0" Style="{StaticResource Card}" Padding="10" Margin="0,0,0,8">
+                        <DockPanel>
+                            <TextBlock DockPanel.Dock="Left" VerticalAlignment="Center"
+                                       Text="{loc:Loc Filter}" Margin="0,0,10,0" FontWeight="SemiBold"/>
+                            <Button DockPanel.Dock="Right" Content="✕"
+                                    Command="{Binding ClearFilterCommand}"
+                                    Style="{StaticResource OutlineButton}"
+                                    Margin="6,0,0,0" MinWidth="40"
+                                    Visibility="{Binding UserFilter, Converter={StaticResource StringNotEmptyToVisibility}}" Width="46"/>
+                            <TextBox Text="{Binding UserFilter, UpdateSourceTrigger=PropertyChanged}"
+                                     Padding="8,6" VerticalContentAlignment="Center"/>
+                        </DockPanel>
+                    </Border>
+
+                    <Border Grid.Row="1" Style="{StaticResource Card}" Padding="0">
+                        <DataGrid x:Name="UsersGrid"
+                                  ItemsSource="{Binding UsersView}" Background="Transparent" BorderThickness="0"
+                                  IsReadOnly="True" CanUserAddRows="False" CanUserDeleteRows="False"
+                                  CanUserResizeRows="False" AutoGenerateColumns="False"
+                                  CanUserSortColumns="True"
+                                  SelectionMode="Single" SelectedItem="{Binding SelectedUser}"
+                                  GridLinesVisibility="None" HeadersVisibility="Column">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="{loc:Loc Login}" Binding="{Binding Login}" Width="150"/>
+                                <DataGridTextColumn Header="{loc:Loc Nickname}" Binding="{Binding Nickname}" Width="*"/>
+                                <DataGridTextColumn Header="{loc:Loc EloCS2Header}" Binding="{Binding EloCS2}" Width="100"/>
+                                <DataGridTextColumn Header="{loc:Loc EloChessHeader}" Binding="{Binding EloChess}" Width="135"/>
+                                <DataGridTextColumn Header="{loc:Loc TotalMatches}" Binding="{Binding MatchesPlayed}" Width="145"/>
+                                <DataGridTextColumn Header="{loc:Loc Role}" Binding="{Binding RoleLabel}" Width="210"/>
+                                <DataGridTemplateColumn Header="{loc:Loc Status}" Width="110"
+                                                        SortMemberPath="IsBanned">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <TextBlock>
+                                                <TextBlock.Style>
+                                                    <Style TargetType="TextBlock">
+                                                        <Setter Property="Text" Value="{loc:Loc Active}"/>
+                                                        <Setter Property="Foreground" Value="{StaticResource SuccessBrush}"/>
+                                                        <Style.Triggers>
+                                                            <DataTrigger Binding="{Binding IsBanned}" Value="True">
+                                                                <Setter Property="Text" Value="{loc:Loc Banned}"/>
+                                                                <Setter Property="Foreground" Value="{StaticResource DangerBrush}"/>
+                                                            </DataTrigger>
+                                                        </Style.Triggers>
+                                                    </Style>
+                                                </TextBlock.Style>
+                                            </TextBlock>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTemplateColumn Header="" Width="120">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <Button Command="{Binding DataContext.ToggleBanCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                    CommandParameter="{Binding}" Padding="10,4">
+                                                <Button.Style>
+                                                    <Style TargetType="Button" BasedOn="{StaticResource DangerButton}">
+                                                        <Setter Property="Content" Value="{loc:Loc Ban}"/>
+                                                        <Style.Triggers>
+                                                            <DataTrigger Binding="{Binding IsBanned}" Value="True">
+                                                                <Setter Property="Content" Value="{loc:Loc Unban}"/>
+                                                                <Setter Property="Background" Value="{StaticResource SuccessBrush}"/>
+                                                            </DataTrigger>
+                                                        </Style.Triggers>
+                                                    </Style>
+                                                </Button.Style>
+                                            </Button>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Border>
+
+                    <!-- Редактор игрока: добавление, изменение, удаление -->
+                    <Border Grid.Row="2" Style="{StaticResource Card}" Padding="12" Margin="0,8,0,0"
+                            Visibility="{Binding CanManagePlayers, Converter={StaticResource BoolToVisibility}}">
+                        <StackPanel>
+                            <DockPanel LastChildFill="False">
+                                <TextBlock DockPanel.Dock="Left" Text="{loc:Loc PlayerEditor}" FontWeight="SemiBold"
+                                           VerticalAlignment="Center" Margin="0,0,12,0"/>
+                                <Button DockPanel.Dock="Right" Content="{loc:Loc NewPlayer}"
+                                        Command="{Binding NewUserCommand}"
+                                        Style="{StaticResource OutlineButton}"
+                                        Padding="12,4" MinWidth="96" VerticalAlignment="Center"
+                                        ToolTip="{loc:Loc NewPlayerHint}"/>
+                            </DockPanel>
+
+                            <WrapPanel Margin="0,10,0,0">
+                                <StackPanel Margin="0,0,12,8" Width="160">
+                                    <TextBlock Text="{loc:Loc Login}" Style="{StaticResource MutedText}" Margin="0,0,0,4"/>
+                                    <TextBox Text="{Binding EditLogin, UpdateSourceTrigger=PropertyChanged}"
+                                             IsReadOnly="{Binding IsEditing}" Padding="8,6"/>
+                                </StackPanel>
+                                <StackPanel Margin="0,0,12,8" Width="160">
+                                    <TextBlock Text="{loc:Loc Nickname}" Style="{StaticResource MutedText}" Margin="0,0,0,4"/>
+                                    <TextBox Text="{Binding EditNickname, UpdateSourceTrigger=PropertyChanged}" Padding="8,6"/>
+                                </StackPanel>
+                                <StackPanel Margin="0,0,12,8" Width="220">
+                                    <TextBlock Text="{loc:Loc Email}" Style="{StaticResource MutedText}" Margin="0,0,0,4"/>
+                                    <TextBox Text="{Binding EditEmail, UpdateSourceTrigger=PropertyChanged}" Padding="8,6"/>
+                                </StackPanel>
+                                <StackPanel Margin="0,0,12,8" Width="160">
+                                    <TextBlock Text="{loc:Loc Password}" Style="{StaticResource MutedText}" Margin="0,0,0,4"/>
+                                    <PasswordBox x:Name="NewPasswordBox" Padding="8,6"
+                                                 IsEnabled="{Binding IsEditing, Converter={StaticResource InverseBool}}"
+                                                 PasswordChanged="NewPasswordBox_Changed"/>
+                                </StackPanel>
+                                <StackPanel Margin="0,0,12,8" Width="180">
+                                    <TextBlock Text="{loc:Loc Role}" Style="{StaticResource MutedText}" Margin="0,0,0,4"/>
+                                    <ComboBox ItemsSource="{Binding RoleOptions}"
+                                              SelectedItem="{Binding SelectedRole}" Padding="8,6"
+                                              IsEnabled="{Binding CanAssignRoles}"
+                                              ToolTip="{loc:Loc OnlyRootAdmin}">
+                                        <ComboBox.ItemTemplate>
+                                            <DataTemplate>
+                                                <TextBlock Text="{Binding Label}"
+                                                           Foreground="{StaticResource TextPrimaryBrush}"/>
+                                            </DataTemplate>
+                                        </ComboBox.ItemTemplate>
+                                    </ComboBox>
+                                </StackPanel>
+                            </WrapPanel>
+
+                            <StackPanel Orientation="Horizontal" Margin="0,4,0,0">
+                                <Button Content="{loc:Loc Create}" Style="{StaticResource PrimaryButton}"
+                                        Command="{Binding CreateUserCommand}" Padding="16,6" Margin="0,0,8,0"
+                                        IsEnabled="{Binding IsEditing, Converter={StaticResource InverseBool}}"/>
+                                <Button Content="{loc:Loc Save}" Style="{StaticResource OutlineButton}"
+                                        Command="{Binding SaveUserCommand}" Padding="16,6" Margin="0,0,8,0"
+                                        IsEnabled="{Binding IsEditing}"
+                                        ToolTip="{loc:Loc SaveUserHint}"/>
+                                <Button Content="{loc:Loc Delete}" Style="{StaticResource DangerButton}"
+                                        Command="{Binding DeleteUserCommand}" Padding="16,6"
+                                        IsEnabled="{Binding CanDeleteSelectedUser}"
+                                        ToolTip="{loc:Loc DeleteUserHint}"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+            </TabItem>
+
+            <!-- ======================= МАТЧИ ======================= -->
+            <TabItem Header="{loc:Loc AllMatches}">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Border Grid.Row="0" Style="{StaticResource Card}" Padding="0">
+                        <DataGrid ItemsSource="{Binding Matches}" Background="Transparent" BorderThickness="0"
+                                  IsReadOnly="True" CanUserAddRows="False" CanUserDeleteRows="False"
+                                  CanUserResizeRows="False" AutoGenerateColumns="False"
+                                  SelectionMode="Single" SelectedItem="{Binding SelectedMatch}"
+                                  GridLinesVisibility="None" HeadersVisibility="Column">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="{loc:Loc Date}" Binding="{Binding Date, StringFormat=yyyy-MM-dd HH:mm}" Width="160"/>
+                                <DataGridTextColumn Header="{loc:Loc Game}" Binding="{Binding GameLabel}" Width="100"/>
+                                <DataGridTextColumn Header="" Binding="{Binding Summary}" Width="*"/>
+                                <DataGridTemplateColumn Header="" Width="120">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <Button Content="{loc:Loc Details}" Style="{StaticResource OutlineButton}"
+                                                    Command="{Binding DataContext.OpenMatchCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                    CommandParameter="{Binding}" Padding="10,4"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Border>
+
+                    <Border Grid.Row="1" Style="{StaticResource Card}" Padding="12" Margin="0,8,0,0">
+                        <StackPanel>
+                            <TextBlock Text="{loc:Loc MatchEditor}" FontWeight="SemiBold"/>
+                            <TextBlock Text="{loc:Loc MatchJsonHint}" Style="{StaticResource MutedText}"
+                                       Margin="0,4,0,6" TextWrapping="Wrap"/>
+                            <TextBox Text="{Binding EditMatchJson, UpdateSourceTrigger=PropertyChanged}"
+                                     AcceptsReturn="True" Height="110" FontFamily="Consolas"
+                                     VerticalScrollBarVisibility="Auto"
+                                     HorizontalScrollBarVisibility="Auto"
+                                     TextWrapping="NoWrap" Padding="8,6"/>
+                            <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
+                                <Button Content="{loc:Loc Save}" Style="{StaticResource PrimaryButton}"
+                                        Command="{Binding SaveMatchCommand}" Padding="16,6" Margin="0,0,8,0"
+                                        IsEnabled="{Binding HasSelectedMatch}"/>
+                                <Button Content="{loc:Loc Delete}" Style="{StaticResource DangerButton}"
+                                        Command="{Binding DeleteMatchCommand}" Padding="16,6"
+                                        IsEnabled="{Binding HasSelectedMatch}"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</UserControl>

@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Интеграционный тест прикладного API БД.
+
+    Проект НЕ входит в поставку приложения Flux и не собирается вместе с ним.
+    Его назначение — доказать, что код доступа к данным приложения
+    (Flux.Data.IFluxApi) действительно работает с развёрнутой базой
+    flux_tournament, а не «должен работать».
+
+    Исходники FluxApi/PgDatabase/ApiRows/Models не копируются, а подключаются
+    из проекта Flux по относительным путям — тест проверяет именно тот код,
+    который выполняется в приложении.
+  -->
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>Flux.SmokeTest</RootNamespace>
+    <!-- Исходники Flux компилируются как есть; их предупреждения о nullable
+         не должны ломать сборку теста -->
+    <NoWarn>CS8618;CS8602;CS8604;CS8619;CS8625</NoWarn>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Npgsql" Version="8.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <!-- Код доступа к данным приложения Flux -->
+    <Compile Include="..\Flux\Data\Pg\PgDatabase.cs" Link="Flux\PgDatabase.cs" />
+    <Compile Include="..\Flux\Data\Pg\ApiRows.cs" Link="Flux\ApiRows.cs" />
+    <Compile Include="..\Flux\Data\Pg\FluxApi.cs" Link="Flux\FluxApi.cs" />
+    <Compile Include="..\Flux\Models\*.cs" LinkBase="Flux\Models" />
+  </ItemGroup>
+
+</Project>
