@@ -1,0 +1,16 @@
+{
+  "name": "06-04",
+  "version": "1.0.0",
+  "main": "06-04.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@vadim7830/m0603-romigo": "^1.0.2",
+    "sendmail": "^1.6.1"
+  }
+}

@@ -4,8 +4,8 @@ class DB extends EventEmitter {
     constructor() {
         super();
         this.rows = [
-            { id: 1, name: 'Иван', bday: '2000-01-01' },
-            { id: 2, name: 'Мария', bday: '1998-05-12' }
+            { id: 1, name: 'Вадим', bday: '2007-26-02' },
+            { id: 2, name: 'Гриша', bday: '1998-05-12' }
         ];
     }
 

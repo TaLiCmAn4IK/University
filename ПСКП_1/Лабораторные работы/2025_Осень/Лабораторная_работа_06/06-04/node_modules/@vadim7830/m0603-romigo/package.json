@@ -1,0 +1,15 @@
+{
+  "name": "@vadim7830/m0603-romigo",
+  "version": "1.0.2",
+  "description": "Module for sending mails with Nodemailer",
+  "main": "m0603.js",
+  "scripts": {
+    "test": "echo \\\"Error: no test specified\\\" && exit 1"
+  },
+  "author": "vadim7830",
+  "license": "ISC",
+  "dependencies": {
+    "nodemailer": "^7.0.13",
+    "sendmail": "^1.6.1"
+  }
+}

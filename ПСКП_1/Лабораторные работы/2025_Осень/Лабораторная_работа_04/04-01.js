@@ -12,9 +12,12 @@ db.on('DELETE', (data) => console.log('Событие DELETE:', data));
 const server = http.createServer((req, res) => {
     const parsedUrl = url.parse(req.url, true);
     
-    res.setHeader('Access-Control-Allow-Origin', '*');
+    res.setHeader('Access-Control-Allow-Origin', '*'); 
+    // Разрешаем браузеру делать запросы к серверу с любого адреса.
     res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS');
+    // Разрешаем клиенту использовать эти HTTP-методы.
     res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+    // Разрешаем клиенту отправлять заголовок Content-Type.
 
     if (req.method === 'OPTIONS') {
         res.writeHead(204);

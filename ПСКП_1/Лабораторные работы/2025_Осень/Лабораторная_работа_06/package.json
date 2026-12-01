@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "nodemailer": "^10.6.1",
+    "sendmail": "^1.6.1"
+  }
+}
